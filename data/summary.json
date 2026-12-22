@@ -1,0 +1,316 @@
+{
+  "updatedAt": "2026-12-22T19:42:23Z",
+  "companiesCount": 34,
+  "totalJobs": 3513,
+  "salariedJobs": 2324,
+  "addedToday": 3513,
+  "removedToday": 0,
+  "companies": [
+    {
+      "company": "OpenAI",
+      "slug": "openai",
+      "boardUrl": "https://jobs.ashbyhq.com/openai",
+      "activeJobs": 892,
+      "salariedJobs": 669,
+      "medianUsd": 307500,
+      "maxUsd": 1100000
+    },
+    {
+      "company": "Harvey",
+      "slug": "harvey",
+      "boardUrl": "https://jobs.ashbyhq.com/harvey",
+      "activeJobs": 317,
+      "salariedJobs": 211,
+      "medianUsd": 240000,
+      "maxUsd": 500000
+    },
+    {
+      "company": "Ramp",
+      "slug": "ramp",
+      "boardUrl": "https://jobs.ashbyhq.com/ramp",
+      "activeJobs": 180,
+      "salariedJobs": 173,
+      "medianUsd": 208250,
+      "maxUsd": 620000
+    },
+    {
+      "company": "Sierra",
+      "slug": "sierra",
+      "boardUrl": "https://jobs.ashbyhq.com/sierra",
+      "activeJobs": 194,
+      "salariedJobs": 165,
+      "medianUsd": 258750,
+      "maxUsd": 520000
+    },
+    {
+      "company": "Perplexity",
+      "slug": "perplexity",
+      "boardUrl": "https://jobs.ashbyhq.com/perplexity",
+      "activeJobs": 150,
+      "salariedJobs": 127,
+      "medianUsd": 255000,
+      "maxUsd": 550000
+    },
+    {
+      "company": "Baseten",
+      "slug": "baseten",
+      "boardUrl": "https://jobs.ashbyhq.com/baseten",
+      "activeJobs": 115,
+      "salariedJobs": 112,
+      "medianUsd": 247500,
+      "maxUsd": 400000
+    },
+    {
+      "company": "Cohere",
+      "slug": "cohere",
+      "boardUrl": "https://jobs.ashbyhq.com/cohere",
+      "activeJobs": 140,
+      "salariedJobs": 96,
+      "medianUsd": 240000,
+      "maxUsd": 675000
+    },
+    {
+      "company": "Fireworks AI",
+      "slug": "fireworks",
+      "boardUrl": "https://jobs.ashbyhq.com/fireworks",
+      "activeJobs": 99,
+      "salariedJobs": 91,
+      "medianUsd": 233000,
+      "maxUsd": 400000
+    },
+    {
+      "company": "Mercor",
+      "slug": "mercor",
+      "boardUrl": "https://jobs.ashbyhq.com/mercor",
+      "activeJobs": 93,
+      "salariedJobs": 91,
+      "medianUsd": 285000,
+      "maxUsd": 5000000
+    },
+    {
+      "company": "LangChain",
+      "slug": "langchain",
+      "boardUrl": "https://jobs.ashbyhq.com/langchain",
+      "activeJobs": 100,
+      "salariedJobs": 82,
+      "medianUsd": 213750,
+      "maxUsd": 490000
+    },
+    {
+      "company": "Decagon",
+      "slug": "decagon",
+      "boardUrl": "https://jobs.ashbyhq.com/decagon",
+      "activeJobs": 86,
+      "salariedJobs": 82,
+      "medianUsd": 275000,
+      "maxUsd": 430000
+    },
+    {
+      "company": "Modal",
+      "slug": "modal",
+      "boardUrl": "https://jobs.ashbyhq.com/modal",
+      "activeJobs": 71,
+      "salariedJobs": 68,
+      "medianUsd": 232500,
+      "maxUsd": 370000
+    },
+    {
+      "company": "Exa",
+      "slug": "exa",
+      "boardUrl": "https://jobs.ashbyhq.com/exa",
+      "activeJobs": 68,
+      "salariedJobs": 64,
+      "medianUsd": 230000,
+      "maxUsd": 450000
+    },
+    {
+      "company": "Ashby",
+      "slug": "ashby",
+      "boardUrl": "https://jobs.ashbyhq.com/ashby",
+      "activeJobs": 60,
+      "salariedJobs": 60,
+      "medianUsd": 214000,
+      "maxUsd": 407500
+    },
+    {
+      "company": "Parallel",
+      "slug": "parallel",
+      "boardUrl": "https://jobs.ashbyhq.com/parallel",
+      "activeJobs": 43,
+      "salariedJobs": 42,
+      "medianUsd": 225000,
+      "maxUsd": 450000
+    },
+    {
+      "company": "Abridge",
+      "slug": "abridge",
+      "boardUrl": "https://jobs.ashbyhq.com/abridge",
+      "activeJobs": 34,
+      "salariedJobs": 34,
+      "medianUsd": 217000,
+      "maxUsd": 350000
+    },
+    {
+      "company": "Writer",
+      "slug": "writer",
+      "boardUrl": "https://jobs.ashbyhq.com/writer",
+      "activeJobs": 45,
+      "salariedJobs": 31,
+      "medianUsd": 197050,
+      "maxUsd": 384000
+    },
+    {
+      "company": "LiveKit",
+      "slug": "livekit",
+      "boardUrl": "https://jobs.ashbyhq.com/livekit",
+      "activeJobs": 28,
+      "salariedJobs": 28,
+      "medianUsd": 217000,
+      "maxUsd": 320000
+    },
+    {
+      "company": "Replit",
+      "slug": "replit",
+      "boardUrl": "https://jobs.ashbyhq.com/replit",
+      "activeJobs": 31,
+      "salariedJobs": 27,
+      "medianUsd": 278750,
+      "maxUsd": 400000
+    },
+    {
+      "company": "Watershed",
+      "slug": "watershed",
+      "boardUrl": "https://jobs.ashbyhq.com/watershed",
+      "activeJobs": 41,
+      "salariedJobs": 18,
+      "medianUsd": 171300,
+      "maxUsd": 282000
+    },
+    {
+      "company": "Vanta",
+      "slug": "vanta",
+      "boardUrl": "https://jobs.ashbyhq.com/vanta",
+      "activeJobs": 38,
+      "salariedJobs": 14,
+      "medianUsd": 219000,
+      "maxUsd": 513000
+    },
+    {
+      "company": "Linear",
+      "slug": "linear",
+      "boardUrl": "https://jobs.ashbyhq.com/linear",
+      "activeJobs": 33,
+      "salariedJobs": 9,
+      "medianUsd": 228000,
+      "maxUsd": 320000
+    },
+    {
+      "company": "Magic",
+      "slug": "magic",
+      "boardUrl": "https://jobs.ashbyhq.com/magic",
+      "activeJobs": 9,
+      "salariedJobs": 9,
+      "medianUsd": 170000,
+      "maxUsd": 280000
+    },
+    {
+      "company": "Pinecone",
+      "slug": "pinecone",
+      "boardUrl": "https://jobs.ashbyhq.com/pinecone",
+      "activeJobs": 9,
+      "salariedJobs": 9,
+      "medianUsd": 223500,
+      "maxUsd": 270000
+    },
+    {
+      "company": "Cognition",
+      "slug": "cognition",
+      "boardUrl": "https://jobs.ashbyhq.com/cognition",
+      "activeJobs": 185,
+      "salariedJobs": 7,
+      "medianUsd": 200000,
+      "maxUsd": 280000
+    },
+    {
+      "company": "Mintlify",
+      "slug": "mintlify",
+      "boardUrl": "https://jobs.ashbyhq.com/mintlify",
+      "activeJobs": 5,
+      "salariedJobs": 5,
+      "medianUsd": 227500,
+      "maxUsd": 450000
+    },
+    {
+      "company": "Notion",
+      "slug": "notion",
+      "boardUrl": "https://jobs.ashbyhq.com/notion",
+      "activeJobs": 176,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    },
+    {
+      "company": "Factory",
+      "slug": "factory",
+      "boardUrl": "https://jobs.ashbyhq.com/factory",
+      "activeJobs": 84,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    },
+    {
+      "company": "Supabase",
+      "slug": "supabase",
+      "boardUrl": "https://jobs.ashbyhq.com/supabase",
+      "activeJobs": 81,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    },
+    {
+      "company": "ElevenLabs",
+      "slug": "elevenlabs",
+      "boardUrl": "https://jobs.ashbyhq.com/elevenlabs",
+      "activeJobs": 79,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    },
+    {
+      "company": "Resend",
+      "slug": "resend",
+      "boardUrl": "https://jobs.ashbyhq.com/resend",
+      "activeJobs": 15,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    },
+    {
+      "company": "PostHog",
+      "slug": "posthog",
+      "boardUrl": "https://jobs.ashbyhq.com/posthog",
+      "activeJobs": 6,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    },
+    {
+      "company": "Poolside",
+      "slug": "poolside",
+      "boardUrl": "https://jobs.ashbyhq.com/poolside",
+      "activeJobs": 3,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    },
+    {
+      "company": "Runway",
+      "slug": "runway",
+      "boardUrl": "https://jobs.ashbyhq.com/runway",
+      "activeJobs": 3,
+      "salariedJobs": 0,
+      "medianUsd": null,
+      "maxUsd": null
+    }
+  ]
+}

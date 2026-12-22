@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rcarloc.github.io/ai-startup-salaries-live/sitemap.xml
