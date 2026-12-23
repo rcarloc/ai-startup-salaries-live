@@ -640,6 +640,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d"
   },
   {
+    "jobKey": "mercor:de35ed25-a5de-4999-81eb-64778261b99a",
+    "company": "Mercor",
+    "companySlug": "mercor",
+    "title": "Business Intelligence Engineer, Product",
+    "department": "Engineering",
+    "location": "New York City",
+    "isRemote": false,
+    "salaryMin": 200000.0,
+    "salaryMax": 500000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$200K – $500K • Offers Equity",
+    "publishedAt": "2026-12-22T21:29:21.558+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a"
+  },
+  {
     "jobKey": "mercor:cbff2229-0bf0-4ca4-a794-fb3ff358e8e6",
     "company": "Mercor",
     "companySlug": "mercor",
@@ -2654,22 +2670,6 @@
     "compensationSummary": "$300K – $450K • Offers Equity",
     "publishedAt": "2026-11-25T18:29:11.179+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/parallel/08bf27d2-a289-4820-93a4-f163a1fe27b2"
-  },
-  {
-    "jobKey": "perplexity:446ec593-aa8d-4ae4-a2c1-859b8373e1d5",
-    "company": "Perplexity",
-    "companySlug": "perplexity",
-    "title": "Enterprise Sales Manager",
-    "department": "Sales",
-    "location": "New York City",
-    "isRemote": true,
-    "salaryMin": 380000.0,
-    "salaryMax": 450000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$380K – $450K • Offers Equity",
-    "publishedAt": "2026-10-08T20:48:00.336+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Perplexity/446ec593-aa8d-4ae4-a2c1-859b8373e1d5"
   },
   {
     "jobKey": "perplexity:179dfb70-1190-4e92-9f9a-a63218d36ca4",
@@ -5200,6 +5200,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/Sierra/2dee25a0-a0c1-425e-b67a-9d49fc821369"
   },
   {
+    "jobKey": "ramp:b4cbb19e-8249-4339-8eac-20e3806d7999",
+    "company": "Ramp",
+    "companySlug": "ramp",
+    "title": "Enterprise Account Executive | Juno",
+    "department": "Sales",
+    "location": "New York, NY (HQ)",
+    "isRemote": true,
+    "salaryMin": 268000.0,
+    "salaryMax": 409000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$268K – $409K • Offers Equity • Offers Commission • Multiple Ranges",
+    "publishedAt": "2026-12-23T01:13:07.824+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/ramp/b4cbb19e-8249-4339-8eac-20e3806d7999"
+  },
+  {
     "jobKey": "ashby:54714e14-7cbc-4402-b8d4-c0a2dae97299",
     "company": "Ashby",
     "companySlug": "ashby",
@@ -6014,22 +6030,6 @@
     "compensationSummary": "$200K – $400K • Offers Equity",
     "publishedAt": "2026-11-11T18:17:27.257+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/baseten/bed53da9-5d16-482a-94ed-12992dfe0cfe"
-  },
-  {
-    "jobKey": "baseten:cfc186d9-261a-46c6-87a9-fb001edf57e1",
-    "company": "Baseten",
-    "companySlug": "baseten",
-    "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
-    "department": "EPD",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": 200000.0,
-    "salaryMax": 400000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$200K – $400K • Offers Equity",
-    "publishedAt": "2026-11-24T23:07:43.080+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1"
   },
   {
     "jobKey": "baseten:a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
@@ -13008,6 +13008,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/openai/9eb3a6a6-adff-4e82-83b6-97df514ba9bd"
   },
   {
+    "jobKey": "vanta:cecaa30a-37a2-42aa-980e-ca44db8fdb34",
+    "company": "Vanta",
+    "companySlug": "vanta",
+    "title": "Account Executive, Federal",
+    "department": "Revenue",
+    "location": "Remote U.S.",
+    "isRemote": true,
+    "salaryMin": 278000.0,
+    "salaryMax": 327000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$278K – $327K • Offers Equity • This role is also eligible for medical benefits, 401(k) plan, and other company perk programs.",
+    "publishedAt": "2026-12-23T14:28:25.185+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/vanta/cecaa30a-37a2-42aa-980e-ca44db8fdb34"
+  },
+  {
     "jobKey": "openai:8f8e9acf-37e7-4085-9ab4-f794c186331a",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -14320,22 +14336,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0"
   },
   {
-    "jobKey": "openai:ef488192-5cf6-4935-a7cf-9fda0c246638",
-    "company": "OpenAI",
-    "companySlug": "openai",
-    "title": "Threat Investigator (Violent Activities)",
-    "department": "Intelligence & Investigations",
-    "location": "New York City",
-    "isRemote": true,
-    "salaryMin": 198000.0,
-    "salaryMax": 320000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$198K – $320K • Offers Equity",
-    "publishedAt": "2026-12-09T01:14:11.030+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638"
-  },
-  {
     "jobKey": "openai:691b5603-a76c-4c74-8abc-9a02aeb7707e",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -15598,6 +15598,38 @@
     "compensationSummary": "$200K – $300K • Offers Equity",
     "publishedAt": "2026-09-23T22:02:07.270+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/fireworks/445bd3d9-f624-432e-ad96-48eeed79a828"
+  },
+  {
+    "jobKey": "harvey:2e064aa4-effe-40db-ad73-daa8fa325b7d",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Corporate Business Development Manager, Legal Data",
+    "department": "Business Development",
+    "location": "San Francisco",
+    "isRemote": true,
+    "salaryMin": 200000.0,
+    "salaryMax": 300000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$200K – $300K • Offers Equity • Offers Bonus • OTE 70/30",
+    "publishedAt": "2026-10-21T00:15:26.824+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/2e064aa4-effe-40db-ad73-daa8fa325b7d"
+  },
+  {
+    "jobKey": "harvey:6825190c-0cbe-4b53-976a-26afb3734c04",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Corporate Business Development Manager, Legal Data",
+    "department": "Business Development",
+    "location": "New York",
+    "isRemote": true,
+    "salaryMin": 200000.0,
+    "salaryMax": 300000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$200K – $300K • Offers Equity • OTE 70/30",
+    "publishedAt": "2026-10-26T20:04:00.652+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/6825190c-0cbe-4b53-976a-26afb3734c04"
   },
   {
     "jobKey": "harvey:68bb5519-f4a5-4fa4-ba47-886f0abc36d8",
@@ -17136,6 +17168,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/openai/6c6f0e3b-56b1-4431-bb83-0f400772c730"
   },
   {
+    "jobKey": "openai:639f5d04-4411-4d7b-8f84-a71c88ba8e3f",
+    "company": "OpenAI",
+    "companySlug": "openai",
+    "title": "Proposal Manager",
+    "department": "OpenAI for Gov",
+    "location": "Washington, DC",
+    "isRemote": true,
+    "salaryMin": 266000.0,
+    "salaryMax": 295000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$266K – $295K • Offers Equity",
+    "publishedAt": "2026-12-16T14:39:42.539+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/openai/639f5d04-4411-4d7b-8f84-a71c88ba8e3f"
+  },
+  {
     "jobKey": "openai:1dcee8e6-4543-4d01-bc0e-a230bd54b263",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -18544,6 +18592,86 @@
     "jobUrl": "https://jobs.ashbyhq.com/Watershed/96d1cf77-2950-4a41-893d-3913472b2ea9"
   },
   {
+    "jobKey": "harvey:d6bdff47-06fb-4f44-a9ee-92de73f5212d",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Senior Cybersecurity Counsel",
+    "department": "Security",
+    "location": "Dallas",
+    "isRemote": true,
+    "salaryMin": 210300.0,
+    "salaryMax": 281450.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$210,300 – $281,450 • Offers Equity",
+    "publishedAt": "2026-12-23T03:57:55.094+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/d6bdff47-06fb-4f44-a9ee-92de73f5212d"
+  },
+  {
+    "jobKey": "harvey:f04d084f-b64b-48c2-9d33-6909814fce5e",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Senior Cybersecurity Counsel",
+    "department": "Security",
+    "location": "New York",
+    "isRemote": true,
+    "salaryMin": 210300.0,
+    "salaryMax": 281450.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$210,300 – $281,450 • Offers Equity",
+    "publishedAt": "2026-12-23T03:57:42.037+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/f04d084f-b64b-48c2-9d33-6909814fce5e"
+  },
+  {
+    "jobKey": "harvey:c57d8ea8-5b8c-41be-87ec-911d4173bdfb",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Senior Cybersecurity Counsel",
+    "department": "Security",
+    "location": "San Francisco",
+    "isRemote": true,
+    "salaryMin": 210300.0,
+    "salaryMax": 281450.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$210,300 – $281,450 • Offers Equity",
+    "publishedAt": "2026-12-23T03:57:50.419+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/c57d8ea8-5b8c-41be-87ec-911d4173bdfb"
+  },
+  {
+    "jobKey": "harvey:904174ee-44e8-4ea1-acdb-d9628b2c5374",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Senior Cybersecurity Counsel",
+    "department": "Security",
+    "location": "Remote",
+    "isRemote": true,
+    "salaryMin": 210300.0,
+    "salaryMax": 281450.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$210,300 – $281,450 • Offers Equity",
+    "publishedAt": "2026-12-23T03:58:26.245+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/904174ee-44e8-4ea1-acdb-d9628b2c5374"
+  },
+  {
+    "jobKey": "harvey:518ab7a6-2173-4933-8e2c-9d8e0e5432cc",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Senior Cybersecurity Counsel",
+    "department": "Security",
+    "location": "Chicago",
+    "isRemote": true,
+    "salaryMin": 210300.0,
+    "salaryMax": 281450.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$210,300 – $281,450 • Offers Equity",
+    "publishedAt": "2026-12-23T03:58:55.576+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/518ab7a6-2173-4933-8e2c-9d8e0e5432cc"
+  },
+  {
     "jobKey": "ashby:92f723a8-6fb1-4314-a311-8fcf25ea286b",
     "company": "Ashby",
     "companySlug": "ashby",
@@ -19888,38 +20016,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/decagon/ca3766a9-73d4-417b-8957-0ba41a2c2b67"
   },
   {
-    "jobKey": "harvey:2e064aa4-effe-40db-ad73-daa8fa325b7d",
-    "company": "Harvey",
-    "companySlug": "harvey",
-    "title": "Corporate Business Development Manager, Legal Data",
-    "department": "Business Development",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": 200000.0,
-    "salaryMax": 275000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$200K – $275K • Offers Equity • Offers Bonus • OTE 70/30",
-    "publishedAt": "2026-10-21T00:15:26.824+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/harvey/2e064aa4-effe-40db-ad73-daa8fa325b7d"
-  },
-  {
-    "jobKey": "harvey:6825190c-0cbe-4b53-976a-26afb3734c04",
-    "company": "Harvey",
-    "companySlug": "harvey",
-    "title": "Corporate Business Development Manager, Legal Data",
-    "department": "Business Development",
-    "location": "New York",
-    "isRemote": true,
-    "salaryMin": 200000.0,
-    "salaryMax": 275000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$200K – $275K • Offers Equity • OTE 70/30",
-    "publishedAt": "2026-10-26T20:04:00.652+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/harvey/6825190c-0cbe-4b53-976a-26afb3734c04"
-  },
-  {
     "jobKey": "modal:546c9eb1-aaf7-47ba-8e9d-0bcd443b3e94",
     "company": "Modal",
     "companySlug": "modal",
@@ -20656,22 +20752,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ramp/6a508863-352b-4f39-b299-5a3b6693605a"
   },
   {
-    "jobKey": "openai:639f5d04-4411-4d7b-8f84-a71c88ba8e3f",
-    "company": "OpenAI",
-    "companySlug": "openai",
-    "title": "Proposal Manager",
-    "department": "OpenAI for Gov",
-    "location": "Washington, DC",
-    "isRemote": true,
-    "salaryMin": 239400.0,
-    "salaryMax": 265500.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$239.4K – $265.5K • Offers Equity",
-    "publishedAt": "2026-12-16T14:39:42.539+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/openai/639f5d04-4411-4d7b-8f84-a71c88ba8e3f"
-  },
-  {
     "jobKey": "baseten:a4e2e596-2bc4-4422-9623-46b3c0684345",
     "company": "Baseten",
     "companySlug": "baseten",
@@ -21134,6 +21214,22 @@
     "compensationSummary": "$240K – $260K • Offers Equity",
     "publishedAt": "2026-10-13T23:08:00.549+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Abridge/76b8fccd-a683-4583-bdbd-b64b8b407579"
+  },
+  {
+    "jobKey": "abridge:c7f09dee-07ca-444f-803d-961e7f88056b",
+    "company": "Abridge",
+    "companySlug": "abridge",
+    "title": "Member of Technical Staff, Machine Learning Platform",
+    "department": "Builder",
+    "location": "SF Office",
+    "isRemote": true,
+    "salaryMin": 221000.0,
+    "salaryMax": 260000.0,
+    "currency": "USD",
+    "offersEquity": false,
+    "compensationSummary": "$221K – $260K",
+    "publishedAt": "2026-12-23T00:44:24.452+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/Abridge/c7f09dee-07ca-444f-803d-961e7f88056b"
   },
   {
     "jobKey": "baseten:b13ec426-d09d-4122-8112-cf25adbd7d60",
@@ -21854,22 +21950,6 @@
     "compensationSummary": "$184,000 – $259,600 • Offers Equity • Offers Commission • Multiple Ranges",
     "publishedAt": "2026-11-03T23:37:43.501+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/WRITER/9e3b63e1-2a36-4941-9b76-90124cc9d92f"
-  },
-  {
-    "jobKey": "ramp:b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
-    "company": "Ramp",
-    "companySlug": "ramp",
-    "title": "Senior Design Systems Engineer",
-    "department": "Engineering",
-    "location": "Remote (US)",
-    "isRemote": true,
-    "salaryMin": 188000.0,
-    "salaryMax": 259250.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$188,000 – $259,250 • Offers Equity",
-    "publishedAt": "2026-11-12T20:01:54.072+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9"
   },
   {
     "jobKey": "livekit:6ab89fdf-8331-4bb8-a746-059cee5eed7e",
@@ -23806,22 +23886,6 @@
     "compensationSummary": "$158.4K – $242K • Offers Equity • Offers Commission • 70/30 split",
     "publishedAt": "2026-09-17T12:33:01.170+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca"
-  },
-  {
-    "jobKey": "ashby:206c6a86-74e3-4fcf-9175-fdfe07858676",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Manager of Renewals, SMB",
-    "department": "Customer Success",
-    "location": "Remote - US",
-    "isRemote": true,
-    "salaryMin": 180000.0,
-    "salaryMax": 241500.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$180K – $241.5K • Offers Equity • Offers Commission • Multiple Ranges",
-    "publishedAt": "2026-11-10T23:30:21.130+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/206c6a86-74e3-4fcf-9175-fdfe07858676"
   },
   {
     "jobKey": "ashby:7a3ff629-6c67-4aa5-bea4-f1d88b3b4777",
@@ -26048,22 +26112,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/Mintlify/40967df2-9ccd-4bf1-8ce3-5f8c7b8994ed"
   },
   {
-    "jobKey": "openai:88db99b3-9689-43d1-9223-215be81a0c02",
-    "company": "OpenAI",
-    "companySlug": "openai",
-    "title": "AI Deployment Manager (Spanish- and Portuguese-Speaking)",
-    "department": "Go To Market",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": 162000.0,
-    "salaryMax": 230000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$162K – $230K • Offers Equity",
-    "publishedAt": "2026-11-17T00:54:06.702+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/openai/88db99b3-9689-43d1-9223-215be81a0c02"
-  },
-  {
     "jobKey": "openai:04050b95-dde6-48c4-a5a2-1a9691560e82",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -26270,22 +26318,6 @@
     "compensationSummary": "$150K – $230K • Offers Equity",
     "publishedAt": "2026-04-02T22:55:16.420+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Perplexity/18509f15-ab49-450d-8a01-4b280e464ad0"
-  },
-  {
-    "jobKey": "pinecone:7e7c824d-17a6-44ea-9485-6f04ceea5f29",
-    "company": "Pinecone",
-    "companySlug": "pinecone",
-    "title": "Enterprise Product Marketing Manager (Staff)",
-    "department": "Marketing",
-    "location": "New York City",
-    "isRemote": false,
-    "salaryMin": 180000.0,
-    "salaryMax": 230000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$180K – $230K • Offers Equity",
-    "publishedAt": "2026-09-01T20:38:13.061+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/pinecone/7e7c824d-17a6-44ea-9485-6f04ceea5f29"
   },
   {
     "jobKey": "ramp:b5bd9c30-4bc3-435e-aec1-43405474d317",
@@ -26990,22 +27022,6 @@
     "compensationSummary": "$175K – $225K • Offers Equity",
     "publishedAt": "2026-11-26T00:26:18.860+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Perplexity/9dfec7e8-33eb-490a-af21-263602426826"
-  },
-  {
-    "jobKey": "perplexity:441daa65-5fd9-499d-91ac-acecdc1952d2",
-    "company": "Perplexity",
-    "companySlug": "perplexity",
-    "title": "Global Mobility Lead",
-    "department": "People",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": 125000.0,
-    "salaryMax": 225000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$125K – $225K • Offers Equity",
-    "publishedAt": "2026-09-24T21:19:14.937+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Perplexity/441daa65-5fd9-499d-91ac-acecdc1952d2"
   },
   {
     "jobKey": "replit:4bba56f9-cf14-4140-83dd-eba1dea196e5",
@@ -27888,6 +27904,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/Sierra/7ee4ef0f-a67c-403d-81d2-6af364b09a9f"
   },
   {
+    "jobKey": "livekit:90b59408-db83-41db-8649-367f36366ea6",
+    "company": "LiveKit",
+    "companySlug": "livekit",
+    "title": "Senior Data Engineer",
+    "department": "R&D",
+    "location": "United States (Remote)",
+    "isRemote": true,
+    "salaryMin": 162000.0,
+    "salaryMax": 219000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$162K – $219K • Offers Equity • Multiple Ranges",
+    "publishedAt": "2026-12-22T21:22:35.740+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6"
+  },
+  {
     "jobKey": "livekit:c9cea4ce-9793-4a52-a897-bf805e9ccfb4",
     "company": "LiveKit",
     "companySlug": "livekit",
@@ -28318,22 +28350,6 @@
     "compensationSummary": "$160K – $210K",
     "publishedAt": "2026-10-05T19:04:15.042+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/modal/3ed4e7e4-1765-481b-a1aa-199d1d6d079c"
-  },
-  {
-    "jobKey": "openai:c114b3b0-6b33-4027-b6a3-6d4ef39a1b25",
-    "company": "OpenAI",
-    "companySlug": "openai",
-    "title": "Global Safety Investigations Specialist",
-    "department": "User Operations",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": 189000.0,
-    "salaryMax": 210000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$189K – $210K • Offers Equity",
-    "publishedAt": "2026-12-17T20:21:57.373+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/openai/c114b3b0-6b33-4027-b6a3-6d4ef39a1b25"
   },
   {
     "jobKey": "openai:d990222d-ecf1-417f-a248-6e962b5a18e0",
@@ -30064,6 +30080,38 @@
     "jobUrl": "https://jobs.ashbyhq.com/harvey/cc1fb7e1-f950-4117-951a-e2631b63e07b"
   },
   {
+    "jobKey": "harvey:182d8510-61ba-412e-b9e8-2a6548fc9af2",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Legal Operations Engineer",
+    "department": "Legal",
+    "location": "New York",
+    "isRemote": true,
+    "salaryMin": 136000.0,
+    "salaryMax": 187000.0,
+    "currency": "USD",
+    "offersEquity": false,
+    "compensationSummary": "$136K – $187K • Offers Bonus",
+    "publishedAt": "2026-12-23T08:21:01.964+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/182d8510-61ba-412e-b9e8-2a6548fc9af2"
+  },
+  {
+    "jobKey": "harvey:b0bbb813-d897-4627-905f-6352119321b7",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Legal Operations Engineer",
+    "department": "Legal",
+    "location": "San Francisco",
+    "isRemote": true,
+    "salaryMin": 136000.0,
+    "salaryMax": 187000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$136K – $187K • Offers Equity • Offers Bonus",
+    "publishedAt": "2026-12-23T08:20:55.023+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/b0bbb813-d897-4627-905f-6352119321b7"
+  },
+  {
     "jobKey": "ramp:70c26b31-1afb-4fab-b3d3-019261d428c2",
     "company": "Ramp",
     "companySlug": "ramp",
@@ -30734,6 +30782,22 @@
     "compensationSummary": "$140K – $180K • Offers Equity",
     "publishedAt": "2026-10-27T18:03:01.093+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/magic/1ec5459b-878d-4f42-8ed4-93ddfe88a692"
+  },
+  {
+    "jobKey": "mercor:e2531265-c603-4b18-88eb-fd25f5437c04",
+    "company": "Mercor",
+    "companySlug": "mercor",
+    "title": "Data Partnerships Lead",
+    "department": "Engineering",
+    "location": "San Francisco",
+    "isRemote": false,
+    "salaryMin": 160000.0,
+    "salaryMax": 180000.0,
+    "currency": "USD",
+    "offersEquity": false,
+    "compensationSummary": "$160K – $180K",
+    "publishedAt": "2026-12-22T22:45:13.194+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/mercor/e2531265-c603-4b18-88eb-fd25f5437c04"
   },
   {
     "jobKey": "mercor:a63f7abc-6171-41d1-bf22-307cbeada334",
@@ -32384,54 +32448,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ramp/7ddb6d79-41e5-42f7-8e07-c4efe69d4be0"
   },
   {
-    "jobKey": "harvey:0218421f-4d30-452b-becc-3323663bebd1",
-    "company": "Harvey",
-    "companySlug": "harvey",
-    "title": "CX Specialist",
-    "department": "Customer Experience",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": 88000.0,
-    "salaryMax": 132000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$88K – $132K • Offers Equity",
-    "publishedAt": "2026-12-21T05:36:20.052+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/harvey/0218421f-4d30-452b-becc-3323663bebd1"
-  },
-  {
-    "jobKey": "harvey:63e795a4-a2c5-44a9-b903-13938d23b048",
-    "company": "Harvey",
-    "companySlug": "harvey",
-    "title": "CX Specialist",
-    "department": "Customer Experience",
-    "location": "New York",
-    "isRemote": true,
-    "salaryMin": 88000.0,
-    "salaryMax": 132000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$88K – $132K • Offers Equity",
-    "publishedAt": "2026-12-21T05:35:50.490+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/harvey/63e795a4-a2c5-44a9-b903-13938d23b048"
-  },
-  {
-    "jobKey": "harvey:baca08b9-a1e0-4123-b4c8-0009120b7bb4",
-    "company": "Harvey",
-    "companySlug": "harvey",
-    "title": "CX Specialist",
-    "department": "Customer Experience",
-    "location": "Remote",
-    "isRemote": true,
-    "salaryMin": 88000.0,
-    "salaryMax": 132000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$88K – $132K • Offers Equity",
-    "publishedAt": "2026-12-21T05:36:35.934+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4"
-  },
-  {
     "jobKey": "openai:53479b67-0159-4012-88b9-b91d2fdad505",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -32512,6 +32528,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/harvey/9dc1583b-83f5-4073-9c7c-cf1b4bb49f0e"
   },
   {
+    "jobKey": "mercor:63c60be0-6b52-4037-910f-dae8d21aa41d",
+    "company": "Mercor",
+    "companySlug": "mercor",
+    "title": "Data Partnerships Associate",
+    "department": "Engineering",
+    "location": "San Francisco",
+    "isRemote": false,
+    "salaryMin": 120000.0,
+    "salaryMax": 130000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$120K – $130K • Offers Equity • Offers Bonus • 20/40/80% (meets/exceeds/redefines expectatons) bonus structure",
+    "publishedAt": "2026-12-22T22:38:50.659+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d"
+  },
+  {
     "jobKey": "mercor:12ef2db7-5a92-417b-b101-8779b6fc71d0",
     "company": "Mercor",
     "companySlug": "mercor",
@@ -32590,22 +32622,6 @@
     "compensationSummary": "$92K – $126.5K • Offers Equity • Offers Bonus",
     "publishedAt": "2026-12-03T19:16:42.731+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf"
-  },
-  {
-    "jobKey": "cohere:fbf800f5-d74f-4685-8b74-84627162f95a",
-    "company": "Cohere",
-    "companySlug": "cohere",
-    "title": "Events Marketing Specialist (Public Sector)",
-    "department": "Marketing",
-    "location": "Toronto",
-    "isRemote": true,
-    "salaryMin": 105000.0,
-    "salaryMax": 125000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$105K – $125K • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-12-15T20:33:46.906+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/cohere/fbf800f5-d74f-4685-8b74-84627162f95a"
   },
   {
     "jobKey": "cohere:9635da1d-2fb1-4738-818c-89d4d472dd15",
@@ -32702,6 +32718,54 @@
     "compensationSummary": "$100K – $125K • Offers Equity",
     "publishedAt": "2026-10-12T16:49:04.153+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Perplexity/ed4fb057-3f06-419a-8bb2-9c98f370d477"
+  },
+  {
+    "jobKey": "harvey:0218421f-4d30-452b-becc-3323663bebd1",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "CX Specialist",
+    "department": "Customer Experience",
+    "location": "San Francisco",
+    "isRemote": true,
+    "salaryMin": 88000.0,
+    "salaryMax": 121000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$88K – $121K • Offers Equity",
+    "publishedAt": "2026-12-21T05:36:20.052+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/0218421f-4d30-452b-becc-3323663bebd1"
+  },
+  {
+    "jobKey": "harvey:63e795a4-a2c5-44a9-b903-13938d23b048",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "CX Specialist",
+    "department": "Customer Experience",
+    "location": "New York",
+    "isRemote": true,
+    "salaryMin": 88000.0,
+    "salaryMax": 121000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$88K – $121K • Offers Equity",
+    "publishedAt": "2026-12-21T05:35:50.490+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/63e795a4-a2c5-44a9-b903-13938d23b048"
+  },
+  {
+    "jobKey": "harvey:baca08b9-a1e0-4123-b4c8-0009120b7bb4",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "CX Specialist",
+    "department": "Customer Experience",
+    "location": "Remote",
+    "isRemote": true,
+    "salaryMin": 88000.0,
+    "salaryMax": 121000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$88K – $121K • Offers Equity",
+    "publishedAt": "2026-12-21T05:36:35.934+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4"
   },
   {
     "jobKey": "baseten:d36c259a-84b0-4122-bba8-8a053d5e8184",
@@ -33118,6 +33182,22 @@
     "compensationSummary": "$70,000 – $104,250 • Offers Equity • Multiple Ranges",
     "publishedAt": "2026-02-20T13:14:50.065+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Ashby/b64e1498-04ae-4747-8930-a42d4ce6c047"
+  },
+  {
+    "jobKey": "fireworks:f7267c47-a6b0-48dd-9d79-a848228f9acc",
+    "company": "Fireworks AI",
+    "companySlug": "fireworks",
+    "title": "Office Manager, New York",
+    "department": "General Admin",
+    "location": "New York",
+    "isRemote": true,
+    "salaryMin": 80000.0,
+    "salaryMax": 100000.0,
+    "currency": "USD",
+    "offersEquity": false,
+    "compensationSummary": "$80K – $100K",
+    "publishedAt": "2026-12-23T03:22:02.160+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/fireworks/f7267c47-a6b0-48dd-9d79-a848228f9acc"
   },
   {
     "jobKey": "fireworks:cd8233f0-e958-40b5-a9a6-e35ecb9a76a4",
@@ -33600,22 +33680,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00"
   },
   {
-    "jobKey": "ashby:2eea171f-b901-4052-8799-479bbfa097d4",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Manager of Mid-Market Customer Success - EMEA",
-    "department": "Customer Success",
-    "location": "Remote - European Union",
-    "isRemote": true,
-    "salaryMin": 108000.0,
-    "salaryMax": 128250.0,
-    "currency": "GBP",
-    "offersEquity": true,
-    "compensationSummary": "£108,000 – £128,250 • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-12-16T19:31:02.727+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/2eea171f-b901-4052-8799-479bbfa097d4"
-  },
-  {
     "jobKey": "ashby:86a60834-ba64-484d-9658-afa1bc97a957",
     "company": "Ashby",
     "companySlug": "ashby",
@@ -33968,6 +34032,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/baseten/f4a37be3-ae24-43ba-9d98-f45e12a4a685"
   },
   {
+    "jobKey": "baseten:87bbc517-3642-44e3-b9d8-24e11020fb07",
+    "company": "Baseten",
+    "companySlug": "baseten",
+    "title": "Sales Development Manager, EMEA",
+    "department": "GTM",
+    "location": "London",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-22T22:59:48.837+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/baseten/87bbc517-3642-44e3-b9d8-24e11020fb07"
+  },
+  {
     "jobKey": "baseten:8ac0d29a-caa2-49b0-9abb-75073df32c7f",
     "company": "Baseten",
     "companySlug": "baseten",
@@ -34307,7 +34387,7 @@
     "jobKey": "cognition:5f719618-3b50-4dc9-bccb-9d1ee5772147",
     "company": "Cognition",
     "companySlug": "cognition",
-    "title": "Business Value Consultant",
+    "title": "Business Value Manager",
     "department": "Sales",
     "location": "San Francisco",
     "isRemote": false,
@@ -34494,6 +34574,22 @@
     "compensationSummary": "",
     "publishedAt": "2026-12-04T17:09:14.101+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/cognition/222461b4-5cbd-45b8-b60c-8dd401d1af4b"
+  },
+  {
+    "jobKey": "cognition:80a530f2-2117-42a3-9f8a-132ec6042c4c",
+    "company": "Cognition",
+    "companySlug": "cognition",
+    "title": "Counsel, Data and Privacy",
+    "department": "General & Administrative",
+    "location": "San Francisco",
+    "isRemote": false,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-23T00:49:34.423+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/cognition/80a530f2-2117-42a3-9f8a-132ec6042c4c"
   },
   {
     "jobKey": "cognition:b8f45f85-9b82-48bf-ba1b-cd5b291add69",
@@ -35326,6 +35422,22 @@
     "compensationSummary": "",
     "publishedAt": "2026-09-16T00:16:06.280+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/cognition/3e384a5e-2ff7-4368-91f8-5972047318b0"
+  },
+  {
+    "jobKey": "cognition:31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
+    "company": "Cognition",
+    "companySlug": "cognition",
+    "title": "Onboarding Coordinator",
+    "department": "General & Administrative",
+    "location": "San Francisco",
+    "isRemote": false,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-23T00:20:19.736+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/cognition/31d6fdfd-4395-40a2-8ead-33c7ceb6d06b"
   },
   {
     "jobKey": "cognition:80f239cc-7d3f-4764-959b-990aa6c11d0b",
@@ -36478,6 +36590,22 @@
     "compensationSummary": "",
     "publishedAt": "2026-08-06T18:19:30.233+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/cognition/71165bb4-9bc8-49df-9eca-49c4232f72ff"
+  },
+  {
+    "jobKey": "cognition:4e6c9e3e-4c18-4bcd-98bd-79d61db0eb98",
+    "company": "Cognition",
+    "companySlug": "cognition",
+    "title": "Senior Counsel, Corporate and M&A",
+    "department": "General & Administrative",
+    "location": "San Francisco",
+    "isRemote": false,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-23T00:48:44.966+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/cognition/4e6c9e3e-4c18-4bcd-98bd-79d61db0eb98"
   },
   {
     "jobKey": "cognition:69dde874-92ad-435b-ace5-91232fe8bcd6",
@@ -37712,22 +37840,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/cohere/f74933db-e97f-41c9-97ab-daa57880a12b"
   },
   {
-    "jobKey": "cohere:1a31d80f-0d8b-475a-a60a-b13393ba8687",
-    "company": "Cohere",
-    "companySlug": "cohere",
-    "title": "Partner Development Manager - Japan",
-    "department": "Revenue",
-    "location": "Japan",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-09-16T10:20:03.745+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/cohere/1a31d80f-0d8b-475a-a60a-b13393ba8687"
-  },
-  {
     "jobKey": "cohere:55505e1f-eda4-4680-a382-ac4151380ee4",
     "company": "Cohere",
     "companySlug": "cohere",
@@ -37742,22 +37854,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-12-15T08:32:09.810+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4"
-  },
-  {
-    "jobKey": "cohere:e0c52579-05a3-4a54-b960-258cf67eb81e",
-    "company": "Cohere",
-    "companySlug": "cohere",
-    "title": "Payroll Analyst",
-    "department": "Business Operations",
-    "location": "United States",
-    "isRemote": true,
-    "salaryMin": 125000.0,
-    "salaryMax": 145000.0,
-    "currency": "CAD",
-    "offersEquity": true,
-    "compensationSummary": "CA$125K – CA$145K • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-12-16T21:20:02.444+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e"
   },
   {
     "jobKey": "cohere:9b596ab8-0df4-41aa-85da-e07578c082b2",
@@ -38832,22 +38928,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/8cf16203-4039-4bcb-828d-a3d3d6bab4a1"
   },
   {
-    "jobKey": "elevenlabs:84447286-6ea6-4c13-a7f2-4857baf11b48",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "Content Operations - Audiobooks",
-    "department": "Engineering & Product",
-    "location": "United States",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-08T13:59:29.633+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48"
-  },
-  {
     "jobKey": "elevenlabs:0c982eaf-9284-4328-beae-e71eb830deb1",
     "company": "ElevenLabs",
     "companySlug": "elevenlabs",
@@ -38860,7 +38940,7 @@
     "currency": null,
     "offersEquity": false,
     "compensationSummary": "",
-    "publishedAt": "2026-12-22T16:03:00.614+00:00",
+    "publishedAt": "2026-12-22T23:02:42.790+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/0c982eaf-9284-4328-beae-e71eb830deb1"
   },
   {
@@ -39038,22 +39118,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-10-06T13:11:41.385+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/1713bfd7-a63b-4dd4-b6e7-b0b8b8560a4a"
-  },
-  {
-    "jobKey": "elevenlabs:ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "Enterprise Account Executive - Japan",
-    "department": "Revenue",
-    "location": "Japan",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-01T07:24:33.630+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2"
   },
   {
     "jobKey": "elevenlabs:ec04799b-6567-4032-8d6c-3c27261618e1",
@@ -39344,22 +39408,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b"
   },
   {
-    "jobKey": "elevenlabs:f82da674-f6c8-4035-86ef-ff61a7f9cf9c",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "GTM Lead - Outbound & Prospecting",
-    "department": "Revenue",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-11-30T04:24:08.352+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/f82da674-f6c8-4035-86ef-ff61a7f9cf9c"
-  },
-  {
     "jobKey": "elevenlabs:9d13a6ac-6dfc-4bd1-bd81-d341b576c44e",
     "company": "ElevenLabs",
     "companySlug": "elevenlabs",
@@ -39456,22 +39504,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/b43e388f-f204-41c5-a2bc-ee3bc1281e39"
   },
   {
-    "jobKey": "elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "IT Engineer",
-    "department": "Engineering & Product",
-    "location": "Remote",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-09T09:06:31.645+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1"
-  },
-  {
     "jobKey": "elevenlabs:687394d7-fbf8-49ed-822e-c0690191330c",
     "company": "ElevenLabs",
     "companySlug": "elevenlabs",
@@ -39566,22 +39598,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-08-20T08:59:17.488+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac"
-  },
-  {
-    "jobKey": "elevenlabs:945abd50-09e6-4adb-b59b-0f0d17b9d507",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "Product Marketing - Agents",
-    "department": "Growth",
-    "location": "United States",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-18T08:31:40.189+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507"
   },
   {
     "jobKey": "elevenlabs:cf173c80-b9b9-4e27-85fa-a26c68693ea9",
@@ -44080,26 +44096,10 @@
     "jobUrl": "https://jobs.ashbyhq.com/linear/af8d37e8-624a-4f2c-af53-c599b97192a3"
   },
   {
-    "jobKey": "linear:aa0673c5-9e06-42f8-a720-6c2e43930c5a",
-    "company": "Linear",
-    "companySlug": "linear",
-    "title": "Product Support Specialist, APAC",
-    "department": "GTM",
-    "location": "Australia",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-21T23:23:40.829+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/linear/aa0673c5-9e06-42f8-a720-6c2e43930c5a"
-  },
-  {
     "jobKey": "linear:41b3ed5c-f7a0-40b7-8a77-4952868c3d47",
     "company": "Linear",
     "companySlug": "linear",
-    "title": "Product Support Specialist, APAC",
+    "title": "Product Support Specialist, Singapore",
     "department": "GTM",
     "location": "Singapore",
     "isRemote": true,
@@ -44944,22 +44944,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/notion/ff294bf0-7dc1-48d6-876d-25acc8de264e"
   },
   {
-    "jobKey": "notion:b944fa33-8b3c-4078-90c8-b9733d93bfd6",
-    "company": "Notion",
-    "companySlug": "notion",
-    "title": "Commercial Solutions Consultant",
-    "department": "Sales",
-    "location": "Singapore",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-11-13T05:59:12.056+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/notion/b944fa33-8b3c-4078-90c8-b9733d93bfd6"
-  },
-  {
     "jobKey": "notion:15dde0f5-b3fd-4d46-8ec2-0858ebdd888d",
     "company": "Notion",
     "companySlug": "notion",
@@ -45486,6 +45470,22 @@
     "compensationSummary": "",
     "publishedAt": "2026-08-31T19:22:27.714+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/notion/be994bb4-c680-4f57-b3bd-7e689175317f"
+  },
+  {
+    "jobKey": "notion:c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+    "company": "Notion",
+    "companySlug": "notion",
+    "title": "GTM Engineer, Marketing Systems",
+    "department": "Revenue Operations & Strategy",
+    "location": "San Francisco, California",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-23T14:11:09.797+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26"
   },
   {
     "jobKey": "notion:da9a9a45-10e3-4c6a-916f-f89ee4cf29a4",
@@ -46896,22 +46896,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/notion/9fe70944-f84f-421c-8168-bbf21d4b4ca4"
   },
   {
-    "jobKey": "notion:e2e5d89a-9cbc-4844-a04b-5f244e6fb03c",
-    "company": "Notion",
-    "companySlug": "notion",
-    "title": "Solutions Consultant Manager, Mid-Market (Sales Leadership)",
-    "department": "Sales",
-    "location": "Tokyo, Japan",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-22T01:52:52.331+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/notion/e2e5d89a-9cbc-4844-a04b-5f244e6fb03c"
-  },
-  {
     "jobKey": "notion:ead1a249-985b-49b3-bfd1-cced30e985ed",
     "company": "Notion",
     "companySlug": "notion",
@@ -46974,22 +46958,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-08-25T08:27:49.023+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/notion/f7ea6f19-fc0f-482c-b5a8-1271747fea1b"
-  },
-  {
-    "jobKey": "notion:f7da3ea4-12ce-4bb3-95c1-e852336d608e",
-    "company": "Notion",
-    "companySlug": "notion",
-    "title": "Solutions Consultant, Commercial, Italy",
-    "department": "Sales",
-    "location": "Dublin, Ireland",
-    "isRemote": false,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-20T12:45:19.175+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/notion/f7da3ea4-12ce-4bb3-95c1-e852336d608e"
   },
   {
     "jobKey": "notion:10760f33-dd07-4343-ad30-3f26db7f8eee",
@@ -48832,6 +48800,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/openai/e74851c0-6832-4c3f-8623-c67022336dbb"
   },
   {
+    "jobKey": "openai:6acf26c2-3d22-42a4-8e32-f39a958673d7",
+    "company": "OpenAI",
+    "companySlug": "openai",
+    "title": "Client Partner, Ads Solutions - Japan",
+    "department": "Go To Market",
+    "location": "Tokyo, Japan",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-23T13:43:30.781+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/openai/6acf26c2-3d22-42a4-8e32-f39a958673d7"
+  },
+  {
     "jobKey": "openai:0c190360-7ba6-423d-94da-5ffa33e4ddf3",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -49520,22 +49504,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/openai/e90ef6c6-f010-431b-85f4-398cc49459e2"
   },
   {
-    "jobKey": "openai:33b634f9-b92c-4cc8-a632-c33011ea9a37",
-    "company": "OpenAI",
-    "companySlug": "openai",
-    "title": "Global Safety Investigations Specialist",
-    "department": "User Operations",
-    "location": "Dublin, Ireland",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-17T20:26:13.479+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/openai/33b634f9-b92c-4cc8-a632-c33011ea9a37"
-  },
-  {
     "jobKey": "openai:78822bd3-039e-4eb6-8957-75bc86e6c341",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -49664,6 +49632,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/openai/565c001b-c164-477a-88a9-ce81e5e5480d"
   },
   {
+    "jobKey": "openai:a419f833-613c-4530-9c34-bcd578cd27c3",
+    "company": "OpenAI",
+    "companySlug": "openai",
+    "title": "Head of AI Transformation, APAC",
+    "department": "Go To Market",
+    "location": "Singapore",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-23T05:23:11.330+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3"
+  },
+  {
     "jobKey": "openai:3a24a9a2-47e1-427c-ac76-81b5c59b638b",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -49694,22 +49678,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-12-02T09:17:23.562+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/openai/a6c45d7f-b4ea-40a9-9049-7e1cf5efaf0c"
-  },
-  {
-    "jobKey": "openai:3ba1a42d-bad4-4809-979e-c7eb772f5998",
-    "company": "OpenAI",
-    "companySlug": "openai",
-    "title": "Head of GTM Enablement, APJ",
-    "department": "Go To Market",
-    "location": "Singapore",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-11T10:51:15.149+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/openai/3ba1a42d-bad4-4809-979e-c7eb772f5998"
   },
   {
     "jobKey": "openai:103402a5-6391-4cf9-8a87-634695303f04",
@@ -50368,6 +50336,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/openai/dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5"
   },
   {
+    "jobKey": "openai:0c82062e-e8d5-44dd-9a32-926b05e437d3",
+    "company": "OpenAI",
+    "companySlug": "openai",
+    "title": "Recruiting Coordinator Lead",
+    "department": "People",
+    "location": "Singapore",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-22T20:18:09.749+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/openai/0c82062e-e8d5-44dd-9a32-926b05e437d3"
+  },
+  {
     "jobKey": "openai:3001c3b2-9e0b-4d90-a1ec-9666f55d7d84",
     "company": "OpenAI",
     "companySlug": "openai",
@@ -50814,6 +50798,22 @@
     "compensationSummary": "",
     "publishedAt": "2026-12-08T14:52:12.283+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/openai/76526c4a-9154-4c03-98ee-687fdae924b8"
+  },
+  {
+    "jobKey": "openai:e790b9d0-4ce3-4d99-9070-a93a40a8cd72",
+    "company": "OpenAI",
+    "companySlug": "openai",
+    "title": "Senior Manager, Indirect Tax - Brazil and LATAM",
+    "department": "Finance",
+    "location": "São Paulo",
+    "isRemote": false,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-22T20:39:50.680+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/openai/e790b9d0-4ce3-4d99-9070-a93a40a8cd72"
   },
   {
     "jobKey": "openai:988016e1-de50-42be-925a-438b97291c5d",
@@ -51568,22 +51568,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/Perplexity/d38e4b28-6ced-46b0-bb58-37ba49776e77"
   },
   {
-    "jobKey": "poolside:34f0f256-3d1a-4cb6-a936-d143160c4707",
-    "company": "Poolside",
-    "companySlug": "poolside",
-    "title": "Finance Manager",
-    "department": "G&A",
-    "location": "Remote (EMEA/East Coast)",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-11-06T08:50:29.184+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/poolside/34f0f256-3d1a-4cb6-a936-d143160c4707"
-  },
-  {
     "jobKey": "poolside:ade02c95-890f-4f1d-9ca6-05076b6fe687",
     "company": "Poolside",
     "companySlug": "poolside",
@@ -51600,7 +51584,7 @@
     "jobUrl": "https://jobs.ashbyhq.com/poolside/ade02c95-890f-4f1d-9ca6-05076b6fe687"
   },
   {
-    "jobKey": "poolside:12354270-ddde-4da5-aa28-118b96f81093",
+    "jobKey": "poolside:ba9b4272-c37e-4da7-b1e2-2d12e8f33c29",
     "company": "Poolside",
     "companySlug": "poolside",
     "title": "Workplace & People Experience Manager",
@@ -51612,8 +51596,8 @@
     "currency": null,
     "offersEquity": false,
     "compensationSummary": "",
-    "publishedAt": "2026-11-02T10:28:08.419+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/poolside/12354270-ddde-4da5-aa28-118b96f81093"
+    "publishedAt": "2026-12-23T09:21:28.117+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/poolside/ba9b4272-c37e-4da7-b1e2-2d12e8f33c29"
   },
   {
     "jobKey": "posthog:8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3",
@@ -51847,11 +51831,11 @@
     "department": "Business Development",
     "location": "London, UK",
     "isRemote": false,
-    "salaryMin": 84000.0,
-    "salaryMax": 116000.0,
-    "currency": "GBP",
-    "offersEquity": true,
-    "compensationSummary": "£84K – £116K • Offers Equity",
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
     "publishedAt": "2026-12-17T21:19:36.922+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ramp/ddceca80-3bf8-42c0-84ca-39d5ad09f736"
   },
@@ -54352,22 +54336,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5"
   },
   {
-    "jobKey": "supabase:b566fbf8-2894-4314-9533-8fa920e80c19",
-    "company": "Supabase",
-    "companySlug": "supabase",
-    "title": "Executive Assistant to the CEO",
-    "department": "Operations",
-    "location": "Remote, APAC",
-    "isRemote": false,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-06T14:33:50.071+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/supabase/b566fbf8-2894-4314-9533-8fa920e80c19"
-  },
-  {
     "jobKey": "supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
     "company": "Supabase",
     "companySlug": "supabase",
@@ -54720,22 +54688,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/supabase/47bcfdb8-b954-423e-8a9e-85256434575c"
   },
   {
-    "jobKey": "supabase:c20228c2-45ff-4b77-ab77-906f39a06ca3",
-    "company": "Supabase",
-    "companySlug": "supabase",
-    "title": "Product Manager -  Administration & Governance",
-    "department": "Product",
-    "location": "Remote, Global",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-31T10:10:26.137+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/supabase/c20228c2-45ff-4b77-ab77-906f39a06ca3"
-  },
-  {
     "jobKey": "supabase:9a4c9984-07c7-4b47-982f-371de3f6ff50",
     "company": "Supabase",
     "companySlug": "supabase",
@@ -54910,22 +54862,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-11-10T17:43:44.365+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d"
-  },
-  {
-    "jobKey": "supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
-    "company": "Supabase",
-    "companySlug": "supabase",
-    "title": "Software Engineer - AI Tooling Infrastructure",
-    "department": "Engineering",
-    "location": "Remote, Global",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-31T08:47:34.051+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11"
   },
   {
     "jobKey": "supabase:e569b7f7-fa8f-4139-86f6-4f52b456882d",

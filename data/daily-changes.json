@@ -1,458 +1,495 @@
 {
-  "updatedAt": "2026-12-22T19:42:23Z",
-  "addedCount": 3513,
-  "removedCount": 0,
+  "updatedAt": "2026-12-23T15:10:36Z",
+  "addedCount": 25,
+  "removedCount": 29,
   "added": [
     {
-      "jobKey": "mercor:1d59ce50-4207-4d95-b7fd-5a01e90b0897",
+      "jobKey": "mercor:de35ed25-a5de-4999-81eb-64778261b99a",
       "company": "Mercor",
-      "title": "Mercor AI Safety Fund Grants",
-      "salaryMin": 5000000.0,
-      "salaryMax": 5000000.0,
+      "title": "Business Intelligence Engineer, Product",
+      "salaryMin": 200000.0,
+      "salaryMax": 500000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/1d59ce50-4207-4d95-b7fd-5a01e90b0897"
+      "jobUrl": "https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a"
     },
     {
-      "jobKey": "openai:e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
-      "company": "OpenAI",
-      "title": "Software Engineer, Workload Validation",
-      "salaryMin": 850000.0,
-      "salaryMax": 1100000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703"
-    },
-    {
-      "jobKey": "openai:020b2aae-8be0-408c-ab49-20eefa8541af",
-      "company": "OpenAI",
-      "title": "Research Scientist / Research Engineer - Foundations, Search",
-      "salaryMin": 380000.0,
-      "salaryMax": 850000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/020b2aae-8be0-408c-ab49-20eefa8541af"
-    },
-    {
-      "jobKey": "openai:1441816f-6429-426e-8f6d-8e5930a818f9",
-      "company": "OpenAI",
-      "title": "Research Scientist / Research Engineer - Web Understanding and Structured Retrieval, Search",
-      "salaryMin": 380000.0,
-      "salaryMax": 850000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/1441816f-6429-426e-8f6d-8e5930a818f9"
-    },
-    {
-      "jobKey": "openai:5ef10e09-2b3f-41de-b77c-829787302101",
-      "company": "OpenAI",
-      "title": "Research Scientist / Research Engineer, Safety + Alignment, Search",
-      "salaryMin": 380000.0,
-      "salaryMax": 850000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/5ef10e09-2b3f-41de-b77c-829787302101"
-    },
-    {
-      "jobKey": "cohere:49a6485c-c449-4e07-8001-cafc97a39a13",
-      "company": "Cohere",
-      "title": "VP of Sales - Public Sector",
-      "salaryMin": 560000.0,
-      "salaryMax": 675000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/cohere/49a6485c-c449-4e07-8001-cafc97a39a13"
-    },
-    {
-      "jobKey": "cohere:068e9b49-e22b-493c-824f-0cc52840c80c",
-      "company": "Cohere",
-      "title": "VP of Services, Customer Success & Support",
-      "salaryMin": 570000.0,
-      "salaryMax": 675000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/cohere/068e9b49-e22b-493c-824f-0cc52840c80c"
-    },
-    {
-      "jobKey": "ramp:f9d015d7-d5cb-450b-9936-afd8d1c4f4cc",
+      "jobKey": "ramp:b4cbb19e-8249-4339-8eac-20e3806d7999",
       "company": "Ramp",
-      "title": "Manager, Account Executive, Strategic",
-      "salaryMin": 520000.0,
-      "salaryMax": 620000.0,
+      "title": "Enterprise Account Executive | Juno",
+      "salaryMin": 268000.0,
+      "salaryMax": 409000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/ramp/f9d015d7-d5cb-450b-9936-afd8d1c4f4cc"
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b4cbb19e-8249-4339-8eac-20e3806d7999"
     },
     {
-      "jobKey": "openai:97d3670c-e75a-4bb2-a235-171765f5f10e",
-      "company": "OpenAI",
-      "title": "Researcher, Training",
-      "salaryMin": 300000.0,
-      "salaryMax": 600000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/97d3670c-e75a-4bb2-a235-171765f5f10e"
-    },
-    {
-      "jobKey": "openai:8caa3654-aa0e-48f3-a231-5e9dc276253d",
-      "company": "OpenAI",
-      "title": "Engineering Manager, MLE",
-      "salaryMin": 500000.0,
-      "salaryMax": 555000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/8caa3654-aa0e-48f3-a231-5e9dc276253d"
-    },
-    {
-      "jobKey": "openai:80f9f564-d789-47bc-91c3-3babf5a1a33d",
-      "company": "OpenAI",
-      "title": "Machine Learning Engineer, Monetization AI/ML",
-      "salaryMin": 381000.0,
-      "salaryMax": 555000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/80f9f564-d789-47bc-91c3-3babf5a1a33d"
-    },
-    {
-      "jobKey": "perplexity:849874fd-ccb4-4d7e-8551-29c5a418e2c7",
-      "company": "Perplexity",
-      "title": "Member of Technical Staff (Perplexity Frontier Research)",
-      "salaryMin": 250000.0,
-      "salaryMax": 550000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/849874fd-ccb4-4d7e-8551-29c5a418e2c7"
-    },
-    {
-      "jobKey": "openai:eda0d516-94bd-4257-9679-aded0d709fba",
-      "company": "OpenAI",
-      "title": "Engineering Manager, Core Experimentation",
-      "salaryMin": 510000.0,
-      "salaryMax": 536000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/eda0d516-94bd-4257-9679-aded0d709fba"
-    },
-    {
-      "jobKey": "openai:40de0618-fb19-443d-85fd-ba690d3721a8",
-      "company": "OpenAI",
-      "title": "Principal Software Engineer, ChatGPT Education and Learning",
-      "salaryMin": 459000.0,
-      "salaryMax": 536000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/40de0618-fb19-443d-85fd-ba690d3721a8"
-    },
-    {
-      "jobKey": "openai:dd9c7c04-7181-4c65-9c6a-0e04313e3707",
-      "company": "OpenAI",
-      "title": "Principal Software Engineer, Productivity",
-      "salaryMin": 459000.0,
-      "salaryMax": 536000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/dd9c7c04-7181-4c65-9c6a-0e04313e3707"
-    },
-    {
-      "jobKey": "openai:70aaaafa-fe2f-4409-9a72-c0faf50d7d01",
-      "company": "OpenAI",
-      "title": "Software Engineer - Data Aquisition (systems)",
-      "salaryMin": 295000.0,
-      "salaryMax": 536000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/70aaaafa-fe2f-4409-9a72-c0faf50d7d01"
-    },
-    {
-      "jobKey": "mercor:35e1923b-3c1c-4bb4-94d6-ef3a529ef871",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Enterprise Evals Platform",
-      "salaryMin": 220000.0,
-      "salaryMax": 525000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/35e1923b-3c1c-4bb4-94d6-ef3a529ef871"
-    },
-    {
-      "jobKey": "mercor:505df33d-4051-41b7-baa1-82723f3c1229",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Enterprise Evals Platform",
-      "salaryMin": 220000.0,
-      "salaryMax": 525000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229"
-    },
-    {
-      "jobKey": "mercor:f455b12b-7982-46d4-a46a-df018203b559",
-      "company": "Mercor",
-      "title": "Head of Fraud Engineering",
-      "salaryMin": 250000.0,
-      "salaryMax": 520000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/f455b12b-7982-46d4-a46a-df018203b559"
-    },
-    {
-      "jobKey": "mercor:76a155d1-bd69-49a0-9928-c42dc8764f2d",
-      "company": "Mercor",
-      "title": "Head of Fraud Engineering",
-      "salaryMin": 250000.0,
-      "salaryMax": 520000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/76a155d1-bd69-49a0-9928-c42dc8764f2d"
-    },
-    {
-      "jobKey": "sierra:89b2027d-d019-46ca-8071-f8a1a4e647d8",
-      "company": "Sierra",
-      "title": "Public Sector Enterprise Sales Leader",
-      "salaryMin": 470000.0,
-      "salaryMax": 520000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Sierra/89b2027d-d019-46ca-8071-f8a1a4e647d8"
-    },
-    {
-      "jobKey": "openai:1eb32675-b1a0-4c0a-9b57-19ceab07e9e0",
-      "company": "OpenAI",
-      "title": "Data Scientist, Ads Demand",
-      "salaryMin": 293000.0,
-      "salaryMax": 515000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/1eb32675-b1a0-4c0a-9b57-19ceab07e9e0"
-    },
-    {
-      "jobKey": "openai:1f9c3666-82c8-45a7-8d4b-633a265ce996",
-      "company": "OpenAI",
-      "title": "Data Scientist, Identity",
-      "salaryMin": 293000.0,
-      "salaryMax": 515000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996"
-    },
-    {
-      "jobKey": "openai:f5dfd3aa-3bf6-49e2-b780-0da281a21533",
-      "company": "OpenAI",
-      "title": "Data Scientist, SMB Ads Growth",
-      "salaryMin": 293000.0,
-      "salaryMax": 515000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/f5dfd3aa-3bf6-49e2-b780-0da281a21533"
-    },
-    {
-      "jobKey": "vanta:19837d21-971e-4b9d-b078-320895fae28a",
+      "jobKey": "vanta:cecaa30a-37a2-42aa-980e-ca44db8fdb34",
       "company": "Vanta",
-      "title": "Head of Design",
-      "salaryMin": 365000.0,
-      "salaryMax": 513000.0,
+      "title": "Account Executive, Federal",
+      "salaryMin": 278000.0,
+      "salaryMax": 327000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/vanta/19837d21-971e-4b9d-b078-320895fae28a"
+      "jobUrl": "https://jobs.ashbyhq.com/vanta/cecaa30a-37a2-42aa-980e-ca44db8fdb34"
     },
     {
-      "jobKey": "openai:6cc80c7c-c4ec-41e8-bbdd-a66be512106b",
-      "company": "OpenAI",
-      "title": "Incident Commander, Detection & Response - US",
-      "salaryMin": 347000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/6cc80c7c-c4ec-41e8-bbdd-a66be512106b"
-    },
-    {
-      "jobKey": "openai:a01fc9ed-de08-4326-9206-4ee3f08000dc",
-      "company": "OpenAI",
-      "title": "Machine Learning Engineer, Implicit Signals",
-      "salaryMin": 381000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/a01fc9ed-de08-4326-9206-4ee3f08000dc"
-    },
-    {
-      "jobKey": "openai:9f78c41f-8d39-46c9-b9c3-c3b075905b24",
-      "company": "OpenAI",
-      "title": "Network Engineer",
-      "salaryMin": 347000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/9f78c41f-8d39-46c9-b9c3-c3b075905b24"
-    },
-    {
-      "jobKey": "openai:8f1b8c6b-b414-4026-a434-6ca32c3b3e0d",
-      "company": "OpenAI",
-      "title": "Principal Security Engineer, Infrastructure Security",
-      "salaryMin": 401000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/8f1b8c6b-b414-4026-a434-6ca32c3b3e0d"
-    },
-    {
-      "jobKey": "openai:ace42c6d-8663-4b30-9337-ec70cf071d73",
-      "company": "OpenAI",
-      "title": "Principal Software Engineer, Infrastructure Security",
-      "salaryMin": 401000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/ace42c6d-8663-4b30-9337-ec70cf071d73"
-    },
-    {
-      "jobKey": "openai:1f148786-2e00-472a-96b9-0b29015980e1",
-      "company": "OpenAI",
-      "title": "Product Data Scientist - Youth, Families and Learning",
-      "salaryMin": 401000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/1f148786-2e00-472a-96b9-0b29015980e1"
-    },
-    {
-      "jobKey": "openai:f23e6564-d8a4-403c-87ac-5c77c810bf3d",
-      "company": "OpenAI",
-      "title": "Security Incident Response Team Manager",
-      "salaryMin": 401000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d"
-    },
-    {
-      "jobKey": "openai:afbb911e-31db-4cfc-959a-87bbe8912f09",
-      "company": "OpenAI",
-      "title": "Software Engineer, Model Serving Platform (Performance)",
-      "salaryMin": 401000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09"
-    },
-    {
-      "jobKey": "openai:b8ee8378-63a1-4741-a07f-647ece282dea",
-      "company": "OpenAI",
-      "title": "Threat Detection and Response Engineering Manager",
-      "salaryMin": 401000.0,
-      "salaryMax": 510000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/b8ee8378-63a1-4741-a07f-647ece282dea"
-    },
-    {
-      "jobKey": "harvey:a1a3df86-a657-4526-917e-92022d6333a3",
+      "jobKey": "harvey:d6bdff47-06fb-4f44-a9ee-92de73f5212d",
       "company": "Harvey",
-      "title": "Director, Legal Engineer, Product Specialist, AMER",
-      "salaryMin": 450000.0,
-      "salaryMax": 500000.0,
+      "title": "Senior Cybersecurity Counsel",
+      "salaryMin": 210300.0,
+      "salaryMax": 281450.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/a1a3df86-a657-4526-917e-92022d6333a3"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/d6bdff47-06fb-4f44-a9ee-92de73f5212d"
     },
     {
-      "jobKey": "harvey:715fb8ba-fdc2-4de6-bfe6-9b85a41b2ce3",
+      "jobKey": "harvey:f04d084f-b64b-48c2-9d33-6909814fce5e",
       "company": "Harvey",
-      "title": "Director, Legal Engineer, Product Specialist, AMER",
-      "salaryMin": 450000.0,
-      "salaryMax": 500000.0,
+      "title": "Senior Cybersecurity Counsel",
+      "salaryMin": 210300.0,
+      "salaryMax": 281450.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/715fb8ba-fdc2-4de6-bfe6-9b85a41b2ce3"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/f04d084f-b64b-48c2-9d33-6909814fce5e"
     },
     {
-      "jobKey": "harvey:8930ecee-89c6-4089-9d07-1d6289ec5bfc",
+      "jobKey": "harvey:c57d8ea8-5b8c-41be-87ec-911d4173bdfb",
       "company": "Harvey",
-      "title": "Director, Legal Engineering AMER",
-      "salaryMin": 450000.0,
-      "salaryMax": 500000.0,
+      "title": "Senior Cybersecurity Counsel",
+      "salaryMin": 210300.0,
+      "salaryMax": 281450.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/8930ecee-89c6-4089-9d07-1d6289ec5bfc"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/c57d8ea8-5b8c-41be-87ec-911d4173bdfb"
     },
     {
-      "jobKey": "mercor:57c3adbf-a7cd-4bb4-a6fc-779cc81d1daf",
-      "company": "Mercor",
-      "title": "AI Data Systems Tech Lead",
-      "salaryMin": 300000.0,
-      "salaryMax": 500000.0,
+      "jobKey": "harvey:904174ee-44e8-4ea1-acdb-d9628b2c5374",
+      "company": "Harvey",
+      "title": "Senior Cybersecurity Counsel",
+      "salaryMin": 210300.0,
+      "salaryMax": 281450.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/57c3adbf-a7cd-4bb4-a6fc-779cc81d1daf"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/904174ee-44e8-4ea1-acdb-d9628b2c5374"
     },
     {
-      "jobKey": "mercor:fa580f7f-8752-428c-bb6b-439fa72c76e7",
+      "jobKey": "harvey:518ab7a6-2173-4933-8e2c-9d8e0e5432cc",
+      "company": "Harvey",
+      "title": "Senior Cybersecurity Counsel",
+      "salaryMin": 210300.0,
+      "salaryMax": 281450.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/518ab7a6-2173-4933-8e2c-9d8e0e5432cc"
+    },
+    {
+      "jobKey": "abridge:c7f09dee-07ca-444f-803d-961e7f88056b",
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Machine Learning Platform",
+      "salaryMin": 221000.0,
+      "salaryMax": 260000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/Abridge/c7f09dee-07ca-444f-803d-961e7f88056b"
+    },
+    {
+      "jobKey": "livekit:90b59408-db83-41db-8649-367f36366ea6",
+      "company": "LiveKit",
+      "title": "Senior Data Engineer",
+      "salaryMin": 162000.0,
+      "salaryMax": 219000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6"
+    },
+    {
+      "jobKey": "harvey:182d8510-61ba-412e-b9e8-2a6548fc9af2",
+      "company": "Harvey",
+      "title": "Legal Operations Engineer",
+      "salaryMin": 136000.0,
+      "salaryMax": 187000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/182d8510-61ba-412e-b9e8-2a6548fc9af2"
+    },
+    {
+      "jobKey": "harvey:b0bbb813-d897-4627-905f-6352119321b7",
+      "company": "Harvey",
+      "title": "Legal Operations Engineer",
+      "salaryMin": 136000.0,
+      "salaryMax": 187000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/b0bbb813-d897-4627-905f-6352119321b7"
+    },
+    {
+      "jobKey": "mercor:e2531265-c603-4b18-88eb-fd25f5437c04",
       "company": "Mercor",
-      "title": "Agentic Product Engineer, Studio Platform",
+      "title": "Data Partnerships Lead",
       "salaryMin": 160000.0,
-      "salaryMax": 500000.0,
+      "salaryMax": 180000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/fa580f7f-8752-428c-bb6b-439fa72c76e7"
+      "jobUrl": "https://jobs.ashbyhq.com/mercor/e2531265-c603-4b18-88eb-fd25f5437c04"
     },
     {
-      "jobKey": "mercor:9431db0b-904e-4f91-8be7-87fad304db6d",
+      "jobKey": "mercor:63c60be0-6b52-4037-910f-dae8d21aa41d",
       "company": "Mercor",
-      "title": "Backend Software Engineer, Infrastructure",
-      "salaryMin": 160000.0,
-      "salaryMax": 500000.0,
+      "title": "Data Partnerships Associate",
+      "salaryMin": 120000.0,
+      "salaryMax": 130000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d"
+      "jobUrl": "https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d"
     },
     {
-      "jobKey": "mercor:cbff2229-0bf0-4ca4-a794-fb3ff358e8e6",
-      "company": "Mercor",
-      "title": "Engineering Manager, AI Data Products",
-      "salaryMin": 300000.0,
-      "salaryMax": 500000.0,
+      "jobKey": "fireworks:f7267c47-a6b0-48dd-9d79-a848228f9acc",
+      "company": "Fireworks AI",
+      "title": "Office Manager, New York",
+      "salaryMin": 80000.0,
+      "salaryMax": 100000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/cbff2229-0bf0-4ca4-a794-fb3ff358e8e6"
+      "jobUrl": "https://jobs.ashbyhq.com/fireworks/f7267c47-a6b0-48dd-9d79-a848228f9acc"
     },
     {
-      "jobKey": "mercor:b39b38ad-6b71-40da-854f-4a5de2657b50",
-      "company": "Mercor",
-      "title": "Engineering Manager, Applied AI",
-      "salaryMin": 300000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/b39b38ad-6b71-40da-854f-4a5de2657b50"
+      "jobKey": "baseten:87bbc517-3642-44e3-b9d8-24e11020fb07",
+      "company": "Baseten",
+      "title": "Sales Development Manager, EMEA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/baseten/87bbc517-3642-44e3-b9d8-24e11020fb07"
     },
     {
-      "jobKey": "mercor:094e2827-9fb1-49dd-a8a6-e0d4554d4293",
-      "company": "Mercor",
-      "title": "Engineering Manager, Applied AI",
-      "salaryMin": 300000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/094e2827-9fb1-49dd-a8a6-e0d4554d4293"
+      "jobKey": "cognition:80a530f2-2117-42a3-9f8a-132ec6042c4c",
+      "company": "Cognition",
+      "title": "Counsel, Data and Privacy",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/cognition/80a530f2-2117-42a3-9f8a-132ec6042c4c"
     },
     {
-      "jobKey": "mercor:3750ee8a-64d1-46ac-b4f9-6a823f949034",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Agent Product",
-      "salaryMin": 160000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/3750ee8a-64d1-46ac-b4f9-6a823f949034"
+      "jobKey": "cognition:31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
+      "company": "Cognition",
+      "title": "Onboarding Coordinator",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/cognition/31d6fdfd-4395-40a2-8ead-33c7ceb6d06b"
     },
     {
-      "jobKey": "mercor:a24b4495-e8b8-475c-9946-7b7a35403bc2",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Deeptune Environments",
-      "salaryMin": 160000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/a24b4495-e8b8-475c-9946-7b7a35403bc2"
+      "jobKey": "cognition:4e6c9e3e-4c18-4bcd-98bd-79d61db0eb98",
+      "company": "Cognition",
+      "title": "Senior Counsel, Corporate and M&A",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/cognition/4e6c9e3e-4c18-4bcd-98bd-79d61db0eb98"
     },
     {
-      "jobKey": "mercor:4d817fa9-8860-4063-9da7-f484569ed1dc",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Fraud Engineering",
-      "salaryMin": 200000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/4d817fa9-8860-4063-9da7-f484569ed1dc"
+      "jobKey": "notion:c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+      "company": "Notion",
+      "title": "GTM Engineer, Marketing Systems",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26"
     },
     {
-      "jobKey": "mercor:da3f6d36-022d-4b64-a2cc-bbf1a424cc70",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Fraud Engineering",
-      "salaryMin": 200000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/da3f6d36-022d-4b64-a2cc-bbf1a424cc70"
+      "jobKey": "openai:6acf26c2-3d22-42a4-8e32-f39a958673d7",
+      "company": "OpenAI",
+      "title": "Client Partner, Ads Solutions - Japan",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/openai/6acf26c2-3d22-42a4-8e32-f39a958673d7"
     },
     {
-      "jobKey": "mercor:c6f9c6bd-68b8-49c5-aecb-b586616d7102",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Mercor Enterprise Platform",
-      "salaryMin": 160000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/c6f9c6bd-68b8-49c5-aecb-b586616d7102"
+      "jobKey": "openai:a419f833-613c-4530-9c34-bcd578cd27c3",
+      "company": "OpenAI",
+      "title": "Head of AI Transformation, APAC",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3"
     },
     {
-      "jobKey": "mercor:03662092-4f6b-4c82-8d6d-5e7e839c31d7",
-      "company": "Mercor",
-      "title": "Product Engineer, Talent Experience",
-      "salaryMin": 160000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/03662092-4f6b-4c82-8d6d-5e7e839c31d7"
+      "jobKey": "openai:0c82062e-e8d5-44dd-9a32-926b05e437d3",
+      "company": "OpenAI",
+      "title": "Recruiting Coordinator Lead",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/openai/0c82062e-e8d5-44dd-9a32-926b05e437d3"
     },
     {
-      "jobKey": "mercor:b0f22275-9ec5-4725-93f9-ea0104cc1272",
-      "company": "Mercor",
-      "title": "Product Manager",
-      "salaryMin": 180000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/b0f22275-9ec5-4725-93f9-ea0104cc1272"
+      "jobKey": "openai:e790b9d0-4ce3-4d99-9070-a93a40a8cd72",
+      "company": "OpenAI",
+      "title": "Senior Manager, Indirect Tax - Brazil and LATAM",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/openai/e790b9d0-4ce3-4d99-9070-a93a40a8cd72"
+    },
+    {
+      "jobKey": "poolside:ba9b4272-c37e-4da7-b1e2-2d12e8f33c29",
+      "company": "Poolside",
+      "title": "Workplace & People Experience Manager",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/poolside/ba9b4272-c37e-4da7-b1e2-2d12e8f33c29"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "jobKey": "perplexity:446ec593-aa8d-4ae4-a2c1-859b8373e1d5",
+      "company": "Perplexity",
+      "title": "Enterprise Sales Manager",
+      "salaryMin": 380000.0,
+      "salaryMax": 450000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/446ec593-aa8d-4ae4-a2c1-859b8373e1d5"
+    },
+    {
+      "jobKey": "baseten:cfc186d9-261a-46c6-87a9-fb001edf57e1",
+      "company": "Baseten",
+      "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
+      "salaryMin": 200000.0,
+      "salaryMax": 400000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1"
+    },
+    {
+      "jobKey": "openai:ef488192-5cf6-4935-a7cf-9fda0c246638",
+      "company": "OpenAI",
+      "title": "Threat Investigator (Violent Activities)",
+      "salaryMin": 198000.0,
+      "salaryMax": 320000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638"
+    },
+    {
+      "jobKey": "ramp:b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
+      "company": "Ramp",
+      "title": "Senior Design Systems Engineer",
+      "salaryMin": 188000.0,
+      "salaryMax": 259250.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9"
+    },
+    {
+      "jobKey": "ashby:206c6a86-74e3-4fcf-9175-fdfe07858676",
+      "company": "Ashby",
+      "title": "Manager of Renewals, SMB",
+      "salaryMin": 180000.0,
+      "salaryMax": 241500.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/206c6a86-74e3-4fcf-9175-fdfe07858676"
+    },
+    {
+      "jobKey": "openai:88db99b3-9689-43d1-9223-215be81a0c02",
+      "company": "OpenAI",
+      "title": "AI Deployment Manager (Spanish- and Portuguese-Speaking)",
+      "salaryMin": 162000.0,
+      "salaryMax": 230000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/openai/88db99b3-9689-43d1-9223-215be81a0c02"
+    },
+    {
+      "jobKey": "pinecone:7e7c824d-17a6-44ea-9485-6f04ceea5f29",
+      "company": "Pinecone",
+      "title": "Enterprise Product Marketing Manager (Staff)",
+      "salaryMin": 180000.0,
+      "salaryMax": 230000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/pinecone/7e7c824d-17a6-44ea-9485-6f04ceea5f29"
+    },
+    {
+      "jobKey": "perplexity:441daa65-5fd9-499d-91ac-acecdc1952d2",
+      "company": "Perplexity",
+      "title": "Global Mobility Lead",
+      "salaryMin": 125000.0,
+      "salaryMax": 225000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/441daa65-5fd9-499d-91ac-acecdc1952d2"
+    },
+    {
+      "jobKey": "openai:c114b3b0-6b33-4027-b6a3-6d4ef39a1b25",
+      "company": "OpenAI",
+      "title": "Global Safety Investigations Specialist",
+      "salaryMin": 189000.0,
+      "salaryMax": 210000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/openai/c114b3b0-6b33-4027-b6a3-6d4ef39a1b25"
+    },
+    {
+      "jobKey": "cohere:fbf800f5-d74f-4685-8b74-84627162f95a",
+      "company": "Cohere",
+      "title": "Events Marketing Specialist (Public Sector)",
+      "salaryMin": 105000.0,
+      "salaryMax": 125000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/cohere/fbf800f5-d74f-4685-8b74-84627162f95a"
+    },
+    {
+      "jobKey": "ashby:2eea171f-b901-4052-8799-479bbfa097d4",
+      "company": "Ashby",
+      "title": "Manager of Mid-Market Customer Success - EMEA",
+      "salaryMin": 108000.0,
+      "salaryMax": 128250.0,
+      "currency": "GBP",
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/2eea171f-b901-4052-8799-479bbfa097d4"
+    },
+    {
+      "jobKey": "cohere:1a31d80f-0d8b-475a-a60a-b13393ba8687",
+      "company": "Cohere",
+      "title": "Partner Development Manager - Japan",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/cohere/1a31d80f-0d8b-475a-a60a-b13393ba8687"
+    },
+    {
+      "jobKey": "cohere:e0c52579-05a3-4a54-b960-258cf67eb81e",
+      "company": "Cohere",
+      "title": "Payroll Analyst",
+      "salaryMin": 125000.0,
+      "salaryMax": 145000.0,
+      "currency": "CAD",
+      "jobUrl": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e"
+    },
+    {
+      "jobKey": "elevenlabs:84447286-6ea6-4c13-a7f2-4857baf11b48",
+      "company": "ElevenLabs",
+      "title": "Content Operations - Audiobooks",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48"
+    },
+    {
+      "jobKey": "elevenlabs:ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2",
+      "company": "ElevenLabs",
+      "title": "Enterprise Account Executive - Japan",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2"
+    },
+    {
+      "jobKey": "elevenlabs:f82da674-f6c8-4035-86ef-ff61a7f9cf9c",
+      "company": "ElevenLabs",
+      "title": "GTM Lead - Outbound & Prospecting",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/f82da674-f6c8-4035-86ef-ff61a7f9cf9c"
+    },
+    {
+      "jobKey": "elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
+      "company": "ElevenLabs",
+      "title": "IT Engineer",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1"
+    },
+    {
+      "jobKey": "elevenlabs:945abd50-09e6-4adb-b59b-0f0d17b9d507",
+      "company": "ElevenLabs",
+      "title": "Product Marketing - Agents",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507"
+    },
+    {
+      "jobKey": "linear:aa0673c5-9e06-42f8-a720-6c2e43930c5a",
+      "company": "Linear",
+      "title": "Product Support Specialist, APAC",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/linear/aa0673c5-9e06-42f8-a720-6c2e43930c5a"
+    },
+    {
+      "jobKey": "notion:b944fa33-8b3c-4078-90c8-b9733d93bfd6",
+      "company": "Notion",
+      "title": "Commercial Solutions Consultant",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/notion/b944fa33-8b3c-4078-90c8-b9733d93bfd6"
+    },
+    {
+      "jobKey": "notion:e2e5d89a-9cbc-4844-a04b-5f244e6fb03c",
+      "company": "Notion",
+      "title": "Solutions Consultant Manager, Mid-Market (Sales Leadership)",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/notion/e2e5d89a-9cbc-4844-a04b-5f244e6fb03c"
+    },
+    {
+      "jobKey": "notion:f7da3ea4-12ce-4bb3-95c1-e852336d608e",
+      "company": "Notion",
+      "title": "Solutions Consultant, Commercial, Italy",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/notion/f7da3ea4-12ce-4bb3-95c1-e852336d608e"
+    },
+    {
+      "jobKey": "openai:33b634f9-b92c-4cc8-a632-c33011ea9a37",
+      "company": "OpenAI",
+      "title": "Global Safety Investigations Specialist",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/openai/33b634f9-b92c-4cc8-a632-c33011ea9a37"
+    },
+    {
+      "jobKey": "openai:3ba1a42d-bad4-4809-979e-c7eb772f5998",
+      "company": "OpenAI",
+      "title": "Head of GTM Enablement, APJ",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/openai/3ba1a42d-bad4-4809-979e-c7eb772f5998"
+    },
+    {
+      "jobKey": "poolside:34f0f256-3d1a-4cb6-a936-d143160c4707",
+      "company": "Poolside",
+      "title": "Finance Manager",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/poolside/34f0f256-3d1a-4cb6-a936-d143160c4707"
+    },
+    {
+      "jobKey": "poolside:12354270-ddde-4da5-aa28-118b96f81093",
+      "company": "Poolside",
+      "title": "Workplace & People Experience Manager",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/poolside/12354270-ddde-4da5-aa28-118b96f81093"
+    },
+    {
+      "jobKey": "supabase:b566fbf8-2894-4314-9533-8fa920e80c19",
+      "company": "Supabase",
+      "title": "Executive Assistant to the CEO",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/supabase/b566fbf8-2894-4314-9533-8fa920e80c19"
+    },
+    {
+      "jobKey": "supabase:c20228c2-45ff-4b77-ab77-906f39a06ca3",
+      "company": "Supabase",
+      "title": "Product Manager -  Administration & Governance",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/supabase/c20228c2-45ff-4b77-ab77-906f39a06ca3"
+    },
+    {
+      "jobKey": "supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
+      "company": "Supabase",
+      "title": "Software Engineer - AI Tooling Infrastructure",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11"
+    }
+  ]
 }
