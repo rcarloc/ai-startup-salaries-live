@@ -5,7 +5,7 @@ Daily auto-updating open dataset of **3,509 live jobs** and **2,326 published sa
 - **Live Searchable Page:** https://rcarloc.github.io/ai-startup-salaries-live/
 - **Download CSV:** https://raw.githubusercontent.com/rcarloc/ai-startup-salaries-live/main/data/salaries-latest.csv
 - **Download JSON:** https://raw.githubusercontent.com/rcarloc/ai-startup-salaries-live/main/data/salaries-latest.json
-- **Daily Changes:** `+25` new / `-29` closed ([`data/daily-changes.json`](data/daily-changes.json))
+- **Daily Changes:** `+0` new / `-0` closed ([`data/daily-changes.json`](data/daily-changes.json))
 - **Automate Custom Watchlists / Slack Alerts:** [`accommodating_fuel/ashby-jobs-delta-scraper`](https://apify.com/accommodating_fuel/ashby-jobs-delta-scraper) (`$0.40/1K` jobs, `$0` add-ons) · [`ats-jobs-delta-scraper`](https://apify.com/accommodating_fuel/ats-jobs-delta-scraper) (6 ATS platforms)
 
 ## Top 20 Highest-Paying Live Roles

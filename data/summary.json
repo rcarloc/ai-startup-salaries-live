@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T15:10:36Z",
+  "updatedAt": "2026-12-23T15:25:42Z",
   "companiesCount": 34,
   "totalJobs": 3509,
   "salariedJobs": 2326,
-  "addedToday": 25,
-  "removedToday": 29,
+  "addedToday": 0,
+  "removedToday": 0,
   "companies": [
     {
       "company": "OpenAI",
