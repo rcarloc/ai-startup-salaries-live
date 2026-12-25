@@ -1,864 +1,225 @@
 {
-  "updatedAt": "2026-12-24T15:18:51Z",
-  "addedCount": 49,
-  "removedCount": 46,
+  "updatedAt": "2026-12-25T15:23:52Z",
+  "addedCount": 8,
+  "removedCount": 16,
   "added": [
     {
-      "jobKey": "mercor:55fc9bb6-414b-49fc-b8df-595514bd67f1",
-      "company": "Mercor",
-      "title": "Member of Technical Staff, Mercor Intelligence Index",
-      "salaryMin": 300000.0,
-      "salaryMax": 500000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/55fc9bb6-414b-49fc-b8df-595514bd67f1"
-    },
-    {
-      "jobKey": "perplexity:d11aa34e-9b71-4246-a528-bc8ee1d87f66",
-      "company": "Perplexity",
-      "title": "Regional Sales Director, Enterprise Expansion",
-      "salaryMin": 400000.0,
-      "salaryMax": 450000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/d11aa34e-9b71-4246-a528-bc8ee1d87f66"
-    },
-    {
-      "jobKey": "harvey:d0df031e-23f4-439e-9255-b72e01c04563",
-      "company": "Harvey",
-      "title": "Head of SMB Sales, West",
-      "salaryMin": 425000.0,
-      "salaryMax": 425000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/d0df031e-23f4-439e-9255-b72e01c04563"
-    },
-    {
-      "jobKey": "openai:046e0795-a31d-4436-8cd2-e02b764e36b1",
-      "company": "OpenAI",
-      "title": "Global Head of AI Transformation Academy",
-      "salaryMin": 347000.0,
-      "salaryMax": 405000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1"
-    },
-    {
-      "jobKey": "perplexity:2cfb391c-eaa4-4a97-83da-18ca275d50a5",
-      "company": "Perplexity",
-      "title": "Enterprise Account Executive, Financial Services",
-      "salaryMin": 240000.0,
-      "salaryMax": 400000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/2cfb391c-eaa4-4a97-83da-18ca275d50a5"
-    },
-    {
-      "jobKey": "openai:0681fa01-76c2-47da-9ebd-b4677521e049",
-      "company": "OpenAI",
-      "title": "Head of Sourcing Enablement & Delivery",
-      "salaryMin": 266000.0,
-      "salaryMax": 385000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/0681fa01-76c2-47da-9ebd-b4677521e049"
-    },
-    {
-      "jobKey": "baseten:1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
-      "company": "Baseten",
-      "title": "Frontend Engineer",
-      "salaryMin": 200000.0,
-      "salaryMax": 350000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5"
-    },
-    {
-      "jobKey": "writer:8478022f-96c9-4f2f-9013-b011586e4912",
-      "company": "Writer",
-      "title": "Strategic account executive (West)",
-      "salaryMin": 170000.0,
-      "salaryMax": 350000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/8478022f-96c9-4f2f-9013-b011586e4912"
-    },
-    {
-      "jobKey": "harvey:98fe98e0-3a60-4ae7-85b6-bb0f97f726ec",
-      "company": "Harvey",
-      "title": "Senior Group Product Manager",
-      "salaryMin": 240000.0,
-      "salaryMax": 325000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/98fe98e0-3a60-4ae7-85b6-bb0f97f726ec"
-    },
-    {
-      "jobKey": "writer:ee1899eb-c7fd-4d40-bcc0-2be56fb42964",
-      "company": "Writer",
-      "title": "Transformation lead manager",
-      "salaryMin": 200000.0,
-      "salaryMax": 315000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/ee1899eb-c7fd-4d40-bcc0-2be56fb42964"
-    },
-    {
-      "jobKey": "writer:b0e37ceb-dfe0-4025-88ab-643f43b1ceb5",
-      "company": "Writer",
-      "title": "Enterprise account executive (West)",
-      "salaryMin": 140000.0,
+      "jobKey": "fireworks:a2dc65b3-2ffb-4d2c-96c0-46aab7ddcd3e",
+      "company": "Fireworks AI",
+      "title": "Compute Acquisition Lead",
+      "salaryMin": 275000.0,
       "salaryMax": 300000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/b0e37ceb-dfe0-4025-88ab-643f43b1ceb5"
+      "jobUrl": "https://jobs.ashbyhq.com/fireworks/a2dc65b3-2ffb-4d2c-96c0-46aab7ddcd3e"
     },
     {
-      "jobKey": "modal:ac089ee9-8db7-4b42-91cc-f5529feeceba",
-      "company": "Modal",
-      "title": "Revenue Accountant",
-      "salaryMin": 230000.0,
-      "salaryMax": 280000.0,
+      "jobKey": "fireworks:b04aeb44-a1f4-4851-8637-f84c95f3b744",
+      "company": "Fireworks AI",
+      "title": "Compute Planning & Due Diligence Lead",
+      "salaryMin": 275000.0,
+      "salaryMax": 300000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/modal/ac089ee9-8db7-4b42-91cc-f5529feeceba"
+      "jobUrl": "https://jobs.ashbyhq.com/fireworks/b04aeb44-a1f4-4851-8637-f84c95f3b744"
     },
     {
-      "jobKey": "writer:17ab92be-3b34-42e3-afbd-bff36b9b4a8a",
-      "company": "Writer",
-      "title": "Senior AI transformation lead (West)",
-      "salaryMin": 147200.0,
-      "salaryMax": 259600.0,
+      "jobKey": "baseten:49ca4009-751f-456d-8506-16190e4b5ff7",
+      "company": "Baseten",
+      "title": "Brand Designer",
+      "salaryMin": 190000.0,
+      "salaryMax": 240000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/17ab92be-3b34-42e3-afbd-bff36b9b4a8a"
+      "jobUrl": "https://jobs.ashbyhq.com/baseten/49ca4009-751f-456d-8506-16190e4b5ff7"
     },
     {
-      "jobKey": "abridge:97fcbdec-1089-411d-8a0e-8c6d65437a7e",
-      "company": "Abridge",
-      "title": "Principal Life Sciences Partnerships (Commercial)",
-      "salaryMin": 229500.0,
-      "salaryMax": 255000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Abridge/97fcbdec-1089-411d-8a0e-8c6d65437a7e"
-    },
-    {
-      "jobKey": "writer:ba0463b1-b8ea-4e81-9d74-dce23db94e35",
-      "company": "Writer",
-      "title": "Senior solutions architect (West)",
-      "salaryMin": 155200.0,
-      "salaryMax": 253000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/ba0463b1-b8ea-4e81-9d74-dce23db94e35"
-    },
-    {
-      "jobKey": "langchain:d8a8c75c-0456-440c-982e-3061133ad7f3",
-      "company": "LangChain",
-      "title": "Senior Software Engineer, Database Reliability",
-      "salaryMin": 185000.0,
-      "salaryMax": 250000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3"
-    },
-    {
-      "jobKey": "ashby:206c6a86-74e3-4fcf-9175-fdfe07858676",
-      "company": "Ashby",
-      "title": "Manager of Renewals, SMB",
-      "salaryMin": 180000.0,
-      "salaryMax": 241500.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Ashby/206c6a86-74e3-4fcf-9175-fdfe07858676"
-    },
-    {
-      "jobKey": "openai:b01db220-69a4-4185-ada3-43a86acda6c6",
+      "jobKey": "openai:3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
       "company": "OpenAI",
-      "title": "Cloud Marketplace Deal Ops Lead",
+      "title": "Head of Strategic Buying Programs",
       "salaryMin": 211000.0,
       "salaryMax": 234000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/b01db220-69a4-4185-ada3-43a86acda6c6"
+      "jobUrl": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23"
     },
     {
-      "jobKey": "perplexity:bc417600-17a8-4af7-b8e7-c7f8316a10d4",
-      "company": "Perplexity",
-      "title": "Commercial Account Executive",
+      "jobKey": "decagon:3808ad3a-23f0-437d-8a23-1fdad394416a",
+      "company": "Decagon",
+      "title": "Senior Industry Marketing Manager - Healthcare, Financial Services",
       "salaryMin": 180000.0,
-      "salaryMax": 230000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/bc417600-17a8-4af7-b8e7-c7f8316a10d4"
-    },
-    {
-      "jobKey": "perplexity:073ac241-0218-40c6-a250-bb03394236e5",
-      "company": "Perplexity",
-      "title": "Commercial Account Executive",
-      "salaryMin": 180000.0,
-      "salaryMax": 230000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/073ac241-0218-40c6-a250-bb03394236e5"
-    },
-    {
-      "jobKey": "writer:1b44dea5-0db2-400c-813f-4e09bfad342b",
-      "company": "Writer",
-      "title": "AI transformation lead (West)",
-      "salaryMin": 124800.0,
-      "salaryMax": 220100.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/1b44dea5-0db2-400c-813f-4e09bfad342b"
-    },
-    {
-      "jobKey": "writer:ad837ff9-ead0-4516-b5a8-afa39709dc01",
-      "company": "Writer",
-      "title": "Senior AI adoption lead (West)",
-      "salaryMin": 133600.0,
-      "salaryMax": 219000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/ad837ff9-ead0-4516-b5a8-afa39709dc01"
-    },
-    {
-      "jobKey": "baseten:71c0df96-5c90-4afe-b818-e9d5fdd6af2f",
-      "company": "Baseten",
-      "title": "G&A Recruiter",
-      "salaryMin": 160000.0,
       "salaryMax": 210000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/baseten/71c0df96-5c90-4afe-b818-e9d5fdd6af2f"
+      "jobUrl": "https://jobs.ashbyhq.com/decagon/3808ad3a-23f0-437d-8a23-1fdad394416a"
     },
     {
-      "jobKey": "baseten:e9febea6-ad9f-4136-b4f2-060ef7bb2323",
-      "company": "Baseten",
-      "title": "Technical Recruiter",
-      "salaryMin": 160000.0,
-      "salaryMax": 210000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/baseten/e9febea6-ad9f-4136-b4f2-060ef7bb2323"
-    },
-    {
-      "jobKey": "harvey:9a3eefb5-fe39-40a3-a70c-62de8e7493f3",
-      "company": "Harvey",
-      "title": "Data Operations Engineer",
-      "salaryMin": 148000.0,
-      "salaryMax": 203000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/9a3eefb5-fe39-40a3-a70c-62de8e7493f3"
-    },
-    {
-      "jobKey": "harvey:43c53e4d-2808-4f2a-a542-dc9501daf1a0",
-      "company": "Harvey",
-      "title": "Data Operations Engineer",
-      "salaryMin": 148000.0,
-      "salaryMax": 203000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/43c53e4d-2808-4f2a-a542-dc9501daf1a0"
-    },
-    {
-      "jobKey": "harvey:49d9215e-68e8-4391-a517-1790530e6ad4",
-      "company": "Harvey",
-      "title": "Data Operations Engineer",
-      "salaryMin": 148000.0,
-      "salaryMax": 203000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4"
-    },
-    {
-      "jobKey": "harvey:4f5c1ab8-e90e-4090-ad34-746a7a49387d",
-      "company": "Harvey",
-      "title": "Data Operations Engineer",
-      "salaryMin": 148000.0,
-      "salaryMax": 203000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/4f5c1ab8-e90e-4090-ad34-746a7a49387d"
-    },
-    {
-      "jobKey": "harvey:ec87ff51-18b7-4c47-8e17-056e214b3bf3",
-      "company": "Harvey",
-      "title": "Data Operations Engineer",
-      "salaryMin": 148000.0,
-      "salaryMax": 203000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/ec87ff51-18b7-4c47-8e17-056e214b3bf3"
-    },
-    {
-      "jobKey": "pinecone:0996893f-3913-42d9-9554-a12dcb4ec992",
-      "company": "Pinecone",
-      "title": "Site Reliability Engineer II",
-      "salaryMin": 165000.0,
-      "salaryMax": 190000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992"
-    },
-    {
-      "jobKey": "harvey:6fb67b02-45ad-4645-9eeb-0b5894289654",
-      "company": "Harvey",
-      "title": "Contracts Manager",
-      "salaryMin": 120000.0,
-      "salaryMax": 180000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/6fb67b02-45ad-4645-9eeb-0b5894289654"
-    },
-    {
-      "jobKey": "harvey:d41d17e9-729f-4c85-9b8f-75179f88c6b7",
-      "company": "Harvey",
-      "title": "Contracts Manager",
-      "salaryMin": 120000.0,
-      "salaryMax": 180000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7"
-    },
-    {
-      "jobKey": "harvey:d2f08b9c-8610-4f4d-91b3-bf464dcc0571",
-      "company": "Harvey",
-      "title": "Contracts Manager",
-      "salaryMin": 120000.0,
-      "salaryMax": 180000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/d2f08b9c-8610-4f4d-91b3-bf464dcc0571"
-    },
-    {
-      "jobKey": "harvey:5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde",
-      "company": "Harvey",
-      "title": "Contracts Manager",
-      "salaryMin": 120000.0,
-      "salaryMax": 180000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde"
-    },
-    {
-      "jobKey": "harvey:cc8f74a2-19aa-4a30-b117-122c8404bc60",
-      "company": "Harvey",
-      "title": "Contracts Manager",
-      "salaryMin": 120000.0,
-      "salaryMax": 180000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/cc8f74a2-19aa-4a30-b117-122c8404bc60"
-    },
-    {
-      "jobKey": "langchain:e1dc4e3a-b974-4816-8c05-8c79ec4efa56",
-      "company": "LangChain",
-      "title": "AEO and SEO Manager",
-      "salaryMin": 135000.0,
-      "salaryMax": 180000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/langchain/e1dc4e3a-b974-4816-8c05-8c79ec4efa56"
-    },
-    {
-      "jobKey": "modal:c429f591-7a07-4c7a-b096-7c8b6b05d026",
-      "company": "Modal",
-      "title": "GTM Associate",
-      "salaryMin": 120000.0,
-      "salaryMax": 180000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/modal/c429f591-7a07-4c7a-b096-7c8b6b05d026"
-    },
-    {
-      "jobKey": "openai:782b0e3d-7ad3-46c9-98e2-d12af7710083",
-      "company": "OpenAI",
-      "title": "Technical Intelligence Analyst, Data",
-      "salaryMin": 153000.0,
-      "salaryMax": 170000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083"
-    },
-    {
-      "jobKey": "cohere:0ec580d5-8964-4b45-a3a9-56e55d294034",
+      "jobKey": "cohere:6986213a-a2c4-4fc4-9679-6c444d37dce3",
       "company": "Cohere",
-      "title": "Senior Associate, Corporate Affairs Events",
-      "salaryMin": 115000.0,
-      "salaryMax": 165000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/cohere/0ec580d5-8964-4b45-a3a9-56e55d294034"
-    },
-    {
-      "jobKey": "writer:ff9d56a2-1db4-4a93-9b94-03f56d3fe5f0",
-      "company": "Writer",
-      "title": "Senior field marketing manager, central",
-      "salaryMin": 137000.0,
-      "salaryMax": 160000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/ff9d56a2-1db4-4a93-9b94-03f56d3fe5f0"
-    },
-    {
-      "jobKey": "abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6",
-      "company": "Abridge",
-      "title": "Research Scientist Intern",
+      "title": "Senior Software Engineer, North Foundation",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6"
+      "jobUrl": "https://jobs.ashbyhq.com/cohere/6986213a-a2c4-4fc4-9679-6c444d37dce3"
     },
     {
-      "jobKey": "cohere:4a474c87-abfd-4b1b-b486-2791226a45a0",
+      "jobKey": "cohere:7f4b2bb9-0de4-4c98-944e-2607fd72e51a",
       "company": "Cohere",
-      "title": "Field Marketing Manager, APAC",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/cohere/4a474c87-abfd-4b1b-b486-2791226a45a0"
+      "title": "Talent Attraction & Experience Lead (Contract)",
+      "salaryMin": 215000.0,
+      "salaryMax": 250000.0,
+      "currency": "CAD",
+      "jobUrl": "https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a"
     },
     {
-      "jobKey": "cohere:d4503b09-8e9b-4628-a574-f69cab777572",
-      "company": "Cohere",
-      "title": "Senior Field Marketing Manager, EMEA & UK",
+      "jobKey": "factory:b7dcbc55-a953-4261-9d47-ff65b49b6626",
+      "company": "Factory",
+      "title": "Solutions Architect, Partnerships - Cyber Partners",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/cohere/d4503b09-8e9b-4628-a574-f69cab777572"
-    },
-    {
-      "jobKey": "harvey:2134460e-a809-436d-bb53-d7ed8f58b324",
-      "company": "Harvey",
-      "title": "Customer Success Manager, Mid-Market (Portugese Speaking)",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/2134460e-a809-436d-bb53-d7ed8f58b324"
-    },
-    {
-      "jobKey": "notion:a0d54166-33c2-48aa-ba2e-06a18bb212ad",
-      "company": "Notion",
-      "title": "Americas Workplace Lead",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/notion/a0d54166-33c2-48aa-ba2e-06a18bb212ad"
-    },
-    {
-      "jobKey": "openai:86b35d0d-8475-4a51-8feb-f07c18251f12",
-      "company": "OpenAI",
-      "title": "Sales Enablement, EMEA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/openai/86b35d0d-8475-4a51-8feb-f07c18251f12"
-    },
-    {
-      "jobKey": "pinecone:2b5fb4bf-8f55-4ee9-b2ba-f916ec1411e3",
-      "company": "Pinecone",
-      "title": "Site Reliability Engineer II",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/pinecone/2b5fb4bf-8f55-4ee9-b2ba-f916ec1411e3"
-    },
-    {
-      "jobKey": "poolside:fa740aca-81fa-41ae-8818-b1aa26efc2c8",
-      "company": "Poolside",
-      "title": "Talent Recruiter, Research & Engineering",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/poolside/fa740aca-81fa-41ae-8818-b1aa26efc2c8"
-    },
-    {
-      "jobKey": "sierra:26d1f737-94a6-497e-a672-93f4f652fca7",
-      "company": "Sierra",
-      "title": "Sales Recruiter",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/Sierra/26d1f737-94a6-497e-a672-93f4f652fca7"
+      "jobUrl": "https://jobs.ashbyhq.com/factory/b7dcbc55-a953-4261-9d47-ff65b49b6626"
     }
   ],
   "removed": [
     {
-      "jobKey": "openai:eda0d516-94bd-4257-9679-aded0d709fba",
+      "jobKey": "openai:72c497c3-0350-42d6-b538-abd9e9af9041",
       "company": "OpenAI",
-      "title": "Engineering Manager, Core Experimentation",
-      "salaryMin": 510000.0,
-      "salaryMax": 536000.0,
+      "title": "Account Director, AI Natives & Startups | Expansion",
+      "salaryMin": 405000.0,
+      "salaryMax": 405000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/eda0d516-94bd-4257-9679-aded0d709fba"
+      "jobUrl": "https://jobs.ashbyhq.com/openai/72c497c3-0350-42d6-b538-abd9e9af9041"
     },
     {
-      "jobKey": "openai:435a8ae6-a435-488f-9a48-c160a00a3b2d",
+      "jobKey": "openai:8c528169-a243-4145-9611-b1455fa269ac",
       "company": "OpenAI",
-      "title": "Child Safety Manager",
-      "salaryMin": 393000.0,
-      "salaryMax": 425000.0,
+      "title": "Sales Manager, Mid-Market",
+      "salaryMin": 400000.0,
+      "salaryMax": 400000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/435a8ae6-a435-488f-9a48-c160a00a3b2d"
+      "jobUrl": "https://jobs.ashbyhq.com/openai/8c528169-a243-4145-9611-b1455fa269ac"
     },
     {
-      "jobKey": "langchain:7c4fd239-1166-4ed4-b7bf-686b7a390928",
-      "company": "LangChain",
-      "title": "Enterprise Account Executive (AZ)",
-      "salaryMin": 350000.0,
-      "salaryMax": 350000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/langchain/7c4fd239-1166-4ed4-b7bf-686b7a390928"
-    },
-    {
-      "jobKey": "writer:d6b81436-d6d7-4100-ba5c-552e15238c36",
-      "company": "Writer",
-      "title": "Strategic account executive (West)",
-      "salaryMin": 340000.0,
-      "salaryMax": 350000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/d6b81436-d6d7-4100-ba5c-552e15238c36"
-    },
-    {
-      "jobKey": "openai:60089c12-762c-4369-9a7c-94f8959343a3",
+      "jobKey": "openai:50053f7b-c154-45af-b497-3298c826a15f",
       "company": "OpenAI",
-      "title": "Cyber Operations Lead, Critical Harm Operations",
-      "salaryMin": 252000.0,
-      "salaryMax": 335000.0,
+      "title": "Account Director, AI Natives & Startups | New Business",
+      "salaryMin": 324000.0,
+      "salaryMax": 360000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/60089c12-762c-4369-9a7c-94f8959343a3"
+      "jobUrl": "https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f"
     },
     {
-      "jobKey": "writer:bc3422a6-8889-4fbb-b183-b21b8a6b936f",
-      "company": "Writer",
-      "title": "Transformation lead manager",
+      "jobKey": "openai:fbb68247-eb54-4ad1-94b4-26e0dc24fd23",
+      "company": "OpenAI",
+      "title": "Account Director, Digital Native Enterprise",
+      "salaryMin": 200000.0,
+      "salaryMax": 261000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/openai/fbb68247-eb54-4ad1-94b4-26e0dc24fd23"
+    },
+    {
+      "jobKey": "openai:21a5e85b-631b-4afb-8bdf-3449ca9a6ddc",
+      "company": "OpenAI",
+      "title": "Account Director, SMB",
       "salaryMin": 250000.0,
-      "salaryMax": 315000.0,
+      "salaryMax": 250000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/bc3422a6-8889-4fbb-b183-b21b8a6b936f"
+      "jobUrl": "https://jobs.ashbyhq.com/openai/21a5e85b-631b-4afb-8bdf-3449ca9a6ddc"
     },
     {
-      "jobKey": "writer:5e3d862e-ff3f-4653-b19f-ff271618e160",
-      "company": "Writer",
-      "title": "Enterprise account executive (West)",
-      "salaryMin": 280000.0,
-      "salaryMax": 300000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/5e3d862e-ff3f-4653-b19f-ff271618e160"
-    },
-    {
-      "jobKey": "openai:1566f1cb-dd46-4753-a8e3-7890c55882a3",
+      "jobKey": "openai:673ca4f5-b5dc-448f-be3c-4f888a6d13ed",
       "company": "OpenAI",
-      "title": "B2B Partnerships, Business Development",
-      "salaryMin": 221000.0,
-      "salaryMax": 295000.0,
+      "title": "Account Director, Digital Native Large Enterprise",
+      "salaryMin": 200000.0,
+      "salaryMax": 225000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/1566f1cb-dd46-4753-a8e3-7890c55882a3"
+      "jobUrl": "https://jobs.ashbyhq.com/openai/673ca4f5-b5dc-448f-be3c-4f888a6d13ed"
     },
     {
-      "jobKey": "openai:24d1efa7-2b6d-4f5c-873f-362843ca3395",
-      "company": "OpenAI",
-      "title": "Certification Architect",
-      "salaryMin": 266000.0,
-      "salaryMax": 295000.0,
+      "jobKey": "fireworks:cf2eec9f-be27-4694-861d-87e72ae535a1",
+      "company": "Fireworks AI",
+      "title": "People Partner, GTM",
+      "salaryMin": 200000.0,
+      "salaryMax": 220000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/24d1efa7-2b6d-4f5c-873f-362843ca3395"
+      "jobUrl": "https://jobs.ashbyhq.com/fireworks/cf2eec9f-be27-4694-861d-87e72ae535a1"
     },
     {
-      "jobKey": "openai:91cf75be-a3c6-4f39-9623-f72186fd8553",
-      "company": "OpenAI",
-      "title": "Commissioning Project Lead, Data Center Delivery",
-      "salaryMin": 226000.0,
-      "salaryMax": 285000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/91cf75be-a3c6-4f39-9623-f72186fd8553"
-    },
-    {
-      "jobKey": "harvey:d6bdff47-06fb-4f44-a9ee-92de73f5212d",
-      "company": "Harvey",
-      "title": "Senior Cybersecurity Counsel",
-      "salaryMin": 210300.0,
-      "salaryMax": 281450.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/d6bdff47-06fb-4f44-a9ee-92de73f5212d"
-    },
-    {
-      "jobKey": "harvey:f04d084f-b64b-48c2-9d33-6909814fce5e",
-      "company": "Harvey",
-      "title": "Senior Cybersecurity Counsel",
-      "salaryMin": 210300.0,
-      "salaryMax": 281450.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/f04d084f-b64b-48c2-9d33-6909814fce5e"
-    },
-    {
-      "jobKey": "harvey:c57d8ea8-5b8c-41be-87ec-911d4173bdfb",
-      "company": "Harvey",
-      "title": "Senior Cybersecurity Counsel",
-      "salaryMin": 210300.0,
-      "salaryMax": 281450.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/c57d8ea8-5b8c-41be-87ec-911d4173bdfb"
-    },
-    {
-      "jobKey": "harvey:904174ee-44e8-4ea1-acdb-d9628b2c5374",
-      "company": "Harvey",
-      "title": "Senior Cybersecurity Counsel",
-      "salaryMin": 210300.0,
-      "salaryMax": 281450.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/904174ee-44e8-4ea1-acdb-d9628b2c5374"
-    },
-    {
-      "jobKey": "harvey:518ab7a6-2173-4933-8e2c-9d8e0e5432cc",
-      "company": "Harvey",
-      "title": "Senior Cybersecurity Counsel",
-      "salaryMin": 210300.0,
-      "salaryMax": 281450.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/518ab7a6-2173-4933-8e2c-9d8e0e5432cc"
-    },
-    {
-      "jobKey": "openai:3ae2f8d2-b687-493e-a963-e175fdbd17b9",
-      "company": "OpenAI",
-      "title": "Brand Data Infrastructure Lead",
-      "salaryMin": 239000.0,
-      "salaryMax": 265000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/3ae2f8d2-b687-493e-a963-e175fdbd17b9"
-    },
-    {
-      "jobKey": "writer:9e3b63e1-2a36-4941-9b76-90124cc9d92f",
-      "company": "Writer",
-      "title": "Senior AI transformation lead (West)",
-      "salaryMin": 184000.0,
-      "salaryMax": 259600.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/9e3b63e1-2a36-4941-9b76-90124cc9d92f"
-    },
-    {
-      "jobKey": "writer:04940deb-1a4d-4197-91e8-4600a063d302",
-      "company": "Writer",
-      "title": "Senior solutions architect (West)",
-      "salaryMin": 194000.0,
-      "salaryMax": 253000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/04940deb-1a4d-4197-91e8-4600a063d302"
-    },
-    {
-      "jobKey": "harvey:824ef487-4f82-4ff1-a0b3-34d50d906100",
-      "company": "Harvey",
-      "title": "Lead Copywriter",
-      "salaryMin": 164000.0,
-      "salaryMax": 246000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/824ef487-4f82-4ff1-a0b3-34d50d906100"
-    },
-    {
-      "jobKey": "harvey:63439ab1-eceb-40fc-9326-476335db26fb",
-      "company": "Harvey",
-      "title": "Lead Copywriter",
-      "salaryMin": 164000.0,
-      "salaryMax": 246000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/63439ab1-eceb-40fc-9326-476335db26fb"
-    },
-    {
-      "jobKey": "openai:04050b95-dde6-48c4-a5a2-1a9691560e82",
-      "company": "OpenAI",
-      "title": "Advanced User Education Lead",
-      "salaryMin": 207000.0,
-      "salaryMax": 230000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/04050b95-dde6-48c4-a5a2-1a9691560e82"
-    },
-    {
-      "jobKey": "writer:f27740ea-19f4-4166-8ed3-4d7bb9a870ba",
-      "company": "Writer",
-      "title": "AI transformation lead (West)",
-      "salaryMin": 156000.0,
-      "salaryMax": 220100.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/f27740ea-19f4-4166-8ed3-4d7bb9a870ba"
-    },
-    {
-      "jobKey": "writer:6ad84288-ed0d-4d60-b00a-9e549dd90968",
-      "company": "Writer",
-      "title": "Senior AI adoption lead (West)",
-      "salaryMin": 167000.0,
-      "salaryMax": 219000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/WRITER/6ad84288-ed0d-4d60-b00a-9e549dd90968"
-    },
-    {
-      "jobKey": "openai:a00fce27-16ef-47f0-a584-a1ea37adbc96",
-      "company": "OpenAI",
-      "title": "Partnerships & External Affairs Associate, Global Affairs",
-      "salaryMin": 171000.0,
-      "salaryMax": 190000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96"
-    },
-    {
-      "jobKey": "ashby:43417a55-d261-4351-9841-7d15551a91b9",
+      "jobKey": "ashby:fe44e5a8-1b61-4330-a02d-7f7b66f5ade2",
       "company": "Ashby",
-      "title": "Community Lead & Talent Acquisition Advisor - AMER",
-      "salaryMin": 145000.0,
-      "salaryMax": 186000.0,
+      "title": "Senior Strategic Implementation Specialist - Americas (EST)",
+      "salaryMin": 150000.0,
+      "salaryMax": 200000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Ashby/43417a55-d261-4351-9841-7d15551a91b9"
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/fe44e5a8-1b61-4330-a02d-7f7b66f5ade2"
     },
     {
-      "jobKey": "langchain:c4575cc8-ed78-47d7-8b53-637402e77d8d",
-      "company": "LangChain",
-      "title": "Monetization Operations & Systems Lead",
-      "salaryMin": 155000.0,
-      "salaryMax": 185000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/langchain/c4575cc8-ed78-47d7-8b53-637402e77d8d"
-    },
-    {
-      "jobKey": "langchain:d6673e5e-30c4-413c-bda8-70d15908ff80",
-      "company": "LangChain",
-      "title": "Monetization Operations & Systems Lead",
-      "salaryMin": 155000.0,
-      "salaryMax": 185000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/langchain/d6673e5e-30c4-413c-bda8-70d15908ff80"
-    },
-    {
-      "jobKey": "parallel:67ffeee0-be8a-4f6b-91e1-73db5f3a2158",
-      "company": "Parallel",
-      "title": "People Operations Generalist",
-      "salaryMin": 100000.0,
-      "salaryMax": 150000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/parallel/67ffeee0-be8a-4f6b-91e1-73db5f3a2158"
-    },
-    {
-      "jobKey": "ramp:390f4cd0-e0e4-451c-ae28-e6b19861dda9",
-      "company": "Ramp",
-      "title": "Partner Development Representative | Advisory and Services",
-      "salaryMin": 110000.0,
-      "salaryMax": 120000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/ramp/390f4cd0-e0e4-451c-ae28-e6b19861dda9"
-    },
-    {
-      "jobKey": "ramp:b599c5a9-9c9d-4826-b67a-ca5e012faaad",
-      "company": "Ramp",
-      "title": "Partner Development Representative | Reseller",
-      "salaryMin": 110000.0,
-      "salaryMax": 120000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/ramp/b599c5a9-9c9d-4826-b67a-ca5e012faaad"
-    },
-    {
-      "jobKey": "cohere:5cfb3495-e33f-4cf2-a54d-fa9a5ca3cc3e",
-      "company": "Cohere",
-      "title": "IT Support Specialist",
+      "jobKey": "baseten:b7fad264-bfe7-4d90-a8c7-493e7896c5c7",
+      "company": "Baseten",
+      "title": "Account Executive - Enterprise",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/cohere/5cfb3495-e33f-4cf2-a54d-fa9a5ca3cc3e"
+      "jobUrl": "https://jobs.ashbyhq.com/baseten/b7fad264-bfe7-4d90-a8c7-493e7896c5c7"
     },
     {
-      "jobKey": "elevenlabs:258de005-ab84-4cc7-9a59-1df0c74a12b8",
+      "jobKey": "elevenlabs:b43e388f-f204-41c5-a2bc-ee3bc1281e39",
       "company": "ElevenLabs",
-      "title": "B2B Marketing - India",
+      "title": "Head of Public Sector - US Enterprise",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8"
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/b43e388f-f204-41c5-a2bc-ee3bc1281e39"
     },
     {
-      "jobKey": "elevenlabs:8087977b-f97b-489e-b144-c9444e3d04ad",
+      "jobKey": "elevenlabs:cf173c80-b9b9-4e27-85fa-a26c68693ea9",
       "company": "ElevenLabs",
-      "title": "Global Banking & Financial Services Industry Lead",
+      "title": "Production Manager (English Speaking)",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad"
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/cf173c80-b9b9-4e27-85fa-a26c68693ea9"
     },
     {
-      "jobKey": "elevenlabs:e815e2a8-e3bd-4e41-bbc3-ebe57277927b",
+      "jobKey": "elevenlabs:445bbe06-55ea-4bce-ac3c-2f4b85841872",
       "company": "ElevenLabs",
-      "title": "Global Events Lead",
+      "title": "Public Sector Partnerships - Australia",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/e815e2a8-e3bd-4e41-bbc3-ebe57277927b"
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872"
     },
     {
-      "jobKey": "elevenlabs:0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf",
+      "jobKey": "elevenlabs:71b1f886-593a-43a3-86db-1ab8e2a83496",
       "company": "ElevenLabs",
-      "title": "Global Healthcare Industry Lead",
+      "title": "Public Sector Partnerships - US",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf"
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/71b1f886-593a-43a3-86db-1ab8e2a83496"
     },
     {
-      "jobKey": "factory:cd402f9d-9d92-489b-b58c-d06d086bb34d",
-      "company": "Factory",
-      "title": "GTM Enablement Manager, EMEA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/factory/cd402f9d-9d92-489b-b58c-d06d086bb34d"
-    },
-    {
-      "jobKey": "factory:01a30dff-9d1c-4dd5-b174-10882383840e",
-      "company": "Factory",
-      "title": "Payroll Specialist",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/factory/01a30dff-9d1c-4dd5-b174-10882383840e"
-    },
-    {
-      "jobKey": "harvey:94bcfafb-4059-42f6-ae9c-3c9cd4f0d629",
-      "company": "Harvey",
-      "title": "Corporate Business Development Manager",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/94bcfafb-4059-42f6-ae9c-3c9cd4f0d629"
-    },
-    {
-      "jobKey": "linear:f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f",
-      "company": "Linear",
-      "title": "Creative Producer",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/linear/f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f"
-    },
-    {
-      "jobKey": "linear:c97e034e-19a8-4ec7-89a5-c81987451da8",
-      "company": "Linear",
-      "title": "Creative Producer",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/linear/c97e034e-19a8-4ec7-89a5-c81987451da8"
-    },
-    {
-      "jobKey": "notion:72e0f2c1-d599-4301-8096-491835757b9e",
-      "company": "Notion",
-      "title": "Strategic Finance, Corporate",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/notion/72e0f2c1-d599-4301-8096-491835757b9e"
-    },
-    {
-      "jobKey": "openai:a87671c9-0960-4be9-a9be-028e41bfb60e",
+      "jobKey": "openai:0a1722e3-493a-459d-841f-523ae46ef33e",
       "company": "OpenAI",
-      "title": "Enterprise Account Associate - EMEA",
+      "title": "Account Director, Enterprise",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e"
+      "jobUrl": "https://jobs.ashbyhq.com/openai/0a1722e3-493a-459d-841f-523ae46ef33e"
     },
     {
-      "jobKey": "openai:2c97f0c7-203f-44da-a9ea-875e9a755a82",
-      "company": "OpenAI",
-      "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
+      "jobKey": "vanta:99412127-8d8d-4d25-9393-73e4c17deef4",
+      "company": "Vanta",
+      "title": "Head of Enterprise Sales, EMEA",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82"
+      "jobUrl": "https://jobs.ashbyhq.com/vanta/99412127-8d8d-4d25-9393-73e4c17deef4"
     },
     {
-      "jobKey": "openai:6c88bfaa-7f1b-4175-82f1-6d484a516ca8",
-      "company": "OpenAI",
-      "title": "Enterprise Account Associate - EMEA (German Speaking)",
+      "jobKey": "vanta:ecdf2c04-47a5-4360-a664-4341b9b355ce",
+      "company": "Vanta",
+      "title": "Head of Enterprise Sales, EMEA",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/openai/6c88bfaa-7f1b-4175-82f1-6d484a516ca8"
-    },
-    {
-      "jobKey": "watershed:e05c7a13-164d-4546-b64e-d2ea9165c891",
-      "company": "Watershed",
-      "title": "Product support specialist",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/Watershed/e05c7a13-164d-4546-b64e-d2ea9165c891"
-    },
-    {
-      "jobKey": "watershed:0e118db6-d5a4-47f8-8f17-5b3240039631",
-      "company": "Watershed",
-      "title": "Recruiting coordinator",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/Watershed/0e118db6-d5a4-47f8-8f17-5b3240039631"
+      "jobUrl": "https://jobs.ashbyhq.com/vanta/ecdf2c04-47a5-4360-a664-4341b9b355ce"
     }
   ]
 }

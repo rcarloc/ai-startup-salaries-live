@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T15:18:51Z",
+  "updatedAt": "2026-12-25T15:23:52Z",
   "companiesCount": 34,
-  "totalJobs": 3512,
-  "salariedJobs": 2337,
-  "addedToday": 49,
-  "removedToday": 46,
+  "totalJobs": 3504,
+  "salariedJobs": 2335,
+  "addedToday": 8,
+  "removedToday": 16,
   "companies": [
     {
       "company": "OpenAI",
       "slug": "openai",
       "boardUrl": "https://jobs.ashbyhq.com/openai",
-      "activeJobs": 884,
-      "salariedJobs": 661,
+      "activeJobs": 878,
+      "salariedJobs": 656,
       "medianUsd": 307500,
       "maxUsd": 1100000
     },
@@ -56,7 +56,7 @@
       "slug": "baseten",
       "boardUrl": "https://jobs.ashbyhq.com/baseten",
       "activeJobs": 118,
-      "salariedJobs": 114,
+      "salariedJobs": 115,
       "medianUsd": 247500,
       "maxUsd": 400000
     },
@@ -64,8 +64,8 @@
       "company": "Cohere",
       "slug": "cohere",
       "boardUrl": "https://jobs.ashbyhq.com/cohere",
-      "activeJobs": 139,
-      "salariedJobs": 95,
+      "activeJobs": 141,
+      "salariedJobs": 96,
       "medianUsd": 197000,
       "maxUsd": 675000
     },
@@ -82,17 +82,17 @@
       "company": "Fireworks AI",
       "slug": "fireworks",
       "boardUrl": "https://jobs.ashbyhq.com/fireworks",
-      "activeJobs": 100,
-      "salariedJobs": 92,
-      "medianUsd": 233000,
+      "activeJobs": 101,
+      "salariedJobs": 93,
+      "medianUsd": 239000,
       "maxUsd": 400000
     },
     {
       "company": "Decagon",
       "slug": "decagon",
       "boardUrl": "https://jobs.ashbyhq.com/decagon",
-      "activeJobs": 86,
-      "salariedJobs": 82,
+      "activeJobs": 87,
+      "salariedJobs": 83,
       "medianUsd": 275000,
       "maxUsd": 430000
     },
@@ -127,8 +127,8 @@
       "company": "Ashby",
       "slug": "ashby",
       "boardUrl": "https://jobs.ashbyhq.com/ashby",
-      "activeJobs": 58,
-      "salariedJobs": 58,
+      "activeJobs": 57,
+      "salariedJobs": 57,
       "medianUsd": 214000,
       "maxUsd": 407500
     },
@@ -190,7 +190,7 @@
       "company": "Vanta",
       "slug": "vanta",
       "boardUrl": "https://jobs.ashbyhq.com/vanta",
-      "activeJobs": 39,
+      "activeJobs": 37,
       "salariedJobs": 15,
       "medianUsd": 231250,
       "maxUsd": 513000
@@ -253,7 +253,7 @@
       "company": "Factory",
       "slug": "factory",
       "boardUrl": "https://jobs.ashbyhq.com/factory",
-      "activeJobs": 82,
+      "activeJobs": 83,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
@@ -271,7 +271,7 @@
       "company": "ElevenLabs",
       "slug": "elevenlabs",
       "boardUrl": "https://jobs.ashbyhq.com/elevenlabs",
-      "activeJobs": 70,
+      "activeJobs": 66,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
