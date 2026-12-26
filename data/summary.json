@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T15:23:52Z",
+  "updatedAt": "2026-12-26T14:36:38Z",
   "companiesCount": 34,
-  "totalJobs": 3504,
+  "totalJobs": 3503,
   "salariedJobs": 2335,
-  "addedToday": 8,
-  "removedToday": 16,
+  "addedToday": 0,
+  "removedToday": 1,
   "companies": [
     {
       "company": "OpenAI",
@@ -262,7 +262,7 @@
       "company": "Supabase",
       "slug": "supabase",
       "boardUrl": "https://jobs.ashbyhq.com/supabase",
-      "activeJobs": 78,
+      "activeJobs": 77,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
