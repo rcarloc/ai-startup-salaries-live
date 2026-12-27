@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T14:36:38Z",
-  "addedCount": 0,
-  "removedCount": 1,
-  "added": [],
-  "removed": [
+  "updatedAt": "2026-12-27T14:58:41Z",
+  "addedCount": 1,
+  "removedCount": 0,
+  "added": [
     {
-      "jobKey": "supabase:62dfb104-ae18-46ce-a9ef-836f024c3d6d",
-      "company": "Supabase",
-      "title": "Head of New Media",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/supabase/62dfb104-ae18-46ce-a9ef-836f024c3d6d"
+      "jobKey": "perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2",
+      "company": "Perplexity",
+      "title": "AI Insights Lead",
+      "salaryMin": 250000.0,
+      "salaryMax": 350000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2"
     }
-  ]
+  ],
+  "removed": []
 }

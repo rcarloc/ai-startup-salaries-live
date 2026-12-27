@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T14:36:38Z",
+  "updatedAt": "2026-12-27T14:58:41Z",
   "companiesCount": 34,
-  "totalJobs": 3503,
-  "salariedJobs": 2335,
-  "addedToday": 0,
-  "removedToday": 1,
+  "totalJobs": 3504,
+  "salariedJobs": 2336,
+  "addedToday": 1,
+  "removedToday": 0,
   "companies": [
     {
       "company": "OpenAI",
@@ -46,9 +46,9 @@
       "company": "Perplexity",
       "slug": "perplexity",
       "boardUrl": "https://jobs.ashbyhq.com/perplexity",
-      "activeJobs": 152,
-      "salariedJobs": 129,
-      "medianUsd": 255000,
+      "activeJobs": 153,
+      "salariedJobs": 130,
+      "medianUsd": 257500,
       "maxUsd": 550000
     },
     {
