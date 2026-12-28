@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T14:58:41Z",
+  "updatedAt": "2026-12-28T18:23:54Z",
   "companiesCount": 34,
-  "totalJobs": 3504,
-  "salariedJobs": 2336,
+  "totalJobs": 3494,
+  "salariedJobs": 2329,
   "addedToday": 1,
-  "removedToday": 0,
+  "removedToday": 11,
   "companies": [
     {
       "company": "OpenAI",
       "slug": "openai",
       "boardUrl": "https://jobs.ashbyhq.com/openai",
-      "activeJobs": 878,
-      "salariedJobs": 656,
+      "activeJobs": 875,
+      "salariedJobs": 653,
       "medianUsd": 307500,
       "maxUsd": 1100000
     },
@@ -19,8 +19,8 @@
       "company": "Harvey",
       "slug": "harvey",
       "boardUrl": "https://jobs.ashbyhq.com/harvey",
-      "activeJobs": 329,
-      "salariedJobs": 223,
+      "activeJobs": 325,
+      "salariedJobs": 220,
       "medianUsd": 240000,
       "maxUsd": 500000
     },
@@ -91,8 +91,8 @@
       "company": "Decagon",
       "slug": "decagon",
       "boardUrl": "https://jobs.ashbyhq.com/decagon",
-      "activeJobs": 87,
-      "salariedJobs": 83,
+      "activeJobs": 86,
+      "salariedJobs": 82,
       "medianUsd": 275000,
       "maxUsd": 430000
     },
@@ -100,7 +100,7 @@
       "company": "LangChain",
       "slug": "langchain",
       "boardUrl": "https://jobs.ashbyhq.com/langchain",
-      "activeJobs": 99,
+      "activeJobs": 100,
       "salariedJobs": 81,
       "medianUsd": 215000,
       "maxUsd": 490000
@@ -271,7 +271,7 @@
       "company": "ElevenLabs",
       "slug": "elevenlabs",
       "boardUrl": "https://jobs.ashbyhq.com/elevenlabs",
-      "activeJobs": 66,
+      "activeJobs": 63,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null

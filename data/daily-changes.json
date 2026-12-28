@@ -1,17 +1,117 @@
 {
-  "updatedAt": "2026-12-27T14:58:41Z",
+  "updatedAt": "2026-12-28T18:23:54Z",
   "addedCount": 1,
-  "removedCount": 0,
+  "removedCount": 11,
   "added": [
     {
-      "jobKey": "perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2",
-      "company": "Perplexity",
-      "title": "AI Insights Lead",
-      "salaryMin": 250000.0,
-      "salaryMax": 350000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2"
+      "jobKey": "langchain:f7ac2b20-e069-420c-89a3-3e17efe1483b",
+      "company": "LangChain",
+      "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b"
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "jobKey": "openai:e4ae48d1-e212-4ab2-a008-27b907e53271",
+      "company": "OpenAI",
+      "title": "Partner Programs Lead",
+      "salaryMin": 333000.0,
+      "salaryMax": 370000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/openai/e4ae48d1-e212-4ab2-a008-27b907e53271"
+    },
+    {
+      "jobKey": "harvey:bc94becd-102e-49a1-abdc-5ce42076a68d",
+      "company": "Harvey",
+      "title": "Senior Product Manager, Embedded Experiences",
+      "salaryMin": 177700.0,
+      "salaryMax": 266500.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/bc94becd-102e-49a1-abdc-5ce42076a68d"
+    },
+    {
+      "jobKey": "openai:071802bc-4af9-467b-8c64-b111db58eb12",
+      "company": "OpenAI",
+      "title": "GTM Strategy & Operations, Commercial",
+      "salaryMin": 239000.0,
+      "salaryMax": 265000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12"
+    },
+    {
+      "jobKey": "openai:6bddd87a-0aed-415e-86f0-eccb7dbd32f7",
+      "company": "OpenAI",
+      "title": "Deal Operations, AMER",
+      "salaryMin": 211000.0,
+      "salaryMax": 234000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/openai/6bddd87a-0aed-415e-86f0-eccb7dbd32f7"
+    },
+    {
+      "jobKey": "decagon:95524337-b5e7-4156-9022-af5c192f174d",
+      "company": "Decagon",
+      "title": "Senior Agent Product Manager, Healthcare",
+      "salaryMin": 180000.0,
+      "salaryMax": 225000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/decagon/95524337-b5e7-4156-9022-af5c192f174d"
+    },
+    {
+      "jobKey": "harvey:2a05532b-4746-45ee-965a-ba423efb62fb",
+      "company": "Harvey",
+      "title": "SMB Account Executive",
+      "salaryMin": 180000.0,
+      "salaryMax": 180000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/2a05532b-4746-45ee-965a-ba423efb62fb"
+    },
+    {
+      "jobKey": "harvey:a009e4a8-518e-4d92-a0f4-92f2e2dcee7a",
+      "company": "Harvey",
+      "title": "Sales Development Representative",
+      "salaryMin": 110000.0,
+      "salaryMax": 110000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a"
+    },
+    {
+      "jobKey": "elevenlabs:4ea0ae60-6d14-46e7-b4b9-73afc03011fb",
+      "company": "ElevenLabs",
+      "title": "Customer Incident Response Manager",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/4ea0ae60-6d14-46e7-b4b9-73afc03011fb"
+    },
+    {
+      "jobKey": "elevenlabs:777342d9-9256-4227-8aaa-8bd8e4b6a08b",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b"
+    },
+    {
+      "jobKey": "elevenlabs:ee02db36-19e1-4a0c-9b74-4cc8cda524df",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
+    },
+    {
+      "jobKey": "harvey:710bcb7e-c80d-4f38-99e9-5e9704a54aaf",
+      "company": "Harvey",
+      "title": "Sales Manager, Enterprise, India",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/710bcb7e-c80d-4f38-99e9-5e9704a54aaf"
+    }
+  ]
 }
