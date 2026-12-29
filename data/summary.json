@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-28T18:23:54Z",
+  "updatedAt": "2026-12-29T16:08:25Z",
   "companiesCount": 34,
-  "totalJobs": 3494,
-  "salariedJobs": 2329,
-  "addedToday": 1,
+  "totalJobs": 3493,
+  "salariedJobs": 2324,
+  "addedToday": 10,
   "removedToday": 11,
   "companies": [
     {
       "company": "OpenAI",
       "slug": "openai",
       "boardUrl": "https://jobs.ashbyhq.com/openai",
-      "activeJobs": 875,
-      "salariedJobs": 653,
-      "medianUsd": 307500,
+      "activeJobs": 874,
+      "salariedJobs": 652,
+      "medianUsd": 308250,
       "maxUsd": 1100000
     },
     {
       "company": "Harvey",
       "slug": "harvey",
       "boardUrl": "https://jobs.ashbyhq.com/harvey",
-      "activeJobs": 325,
-      "salariedJobs": 220,
+      "activeJobs": 324,
+      "salariedJobs": 219,
       "medianUsd": 240000,
       "maxUsd": 500000
     },
@@ -82,9 +82,9 @@
       "company": "Fireworks AI",
       "slug": "fireworks",
       "boardUrl": "https://jobs.ashbyhq.com/fireworks",
-      "activeJobs": 101,
-      "salariedJobs": 93,
-      "medianUsd": 239000,
+      "activeJobs": 100,
+      "salariedJobs": 92,
+      "medianUsd": 245000,
       "maxUsd": 400000
     },
     {
@@ -127,8 +127,8 @@
       "company": "Ashby",
       "slug": "ashby",
       "boardUrl": "https://jobs.ashbyhq.com/ashby",
-      "activeJobs": 57,
-      "salariedJobs": 57,
+      "activeJobs": 58,
+      "salariedJobs": 58,
       "medianUsd": 214000,
       "maxUsd": 407500
     },
@@ -136,8 +136,8 @@
       "company": "Parallel",
       "slug": "parallel",
       "boardUrl": "https://jobs.ashbyhq.com/parallel",
-      "activeJobs": 42,
-      "salariedJobs": 41,
+      "activeJobs": 41,
+      "salariedJobs": 40,
       "medianUsd": 225000,
       "maxUsd": 450000
     },
@@ -145,9 +145,9 @@
       "company": "Abridge",
       "slug": "abridge",
       "boardUrl": "https://jobs.ashbyhq.com/abridge",
-      "activeJobs": 37,
-      "salariedJobs": 37,
-      "medianUsd": 223250,
+      "activeJobs": 36,
+      "salariedJobs": 36,
+      "medianUsd": 225000,
       "maxUsd": 350000
     },
     {
@@ -181,8 +181,8 @@
       "company": "Watershed",
       "slug": "watershed",
       "boardUrl": "https://jobs.ashbyhq.com/watershed",
-      "activeJobs": 39,
-      "salariedJobs": 18,
+      "activeJobs": 38,
+      "salariedJobs": 17,
       "medianUsd": 171300,
       "maxUsd": 282000
     },
@@ -199,7 +199,7 @@
       "company": "Linear",
       "slug": "linear",
       "boardUrl": "https://jobs.ashbyhq.com/linear",
-      "activeJobs": 30,
+      "activeJobs": 31,
       "salariedJobs": 9,
       "medianUsd": 228000,
       "maxUsd": 320000
@@ -262,7 +262,7 @@
       "company": "Supabase",
       "slug": "supabase",
       "boardUrl": "https://jobs.ashbyhq.com/supabase",
-      "activeJobs": 77,
+      "activeJobs": 76,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
@@ -271,7 +271,7 @@
       "company": "ElevenLabs",
       "slug": "elevenlabs",
       "boardUrl": "https://jobs.ashbyhq.com/elevenlabs",
-      "activeJobs": 63,
+      "activeJobs": 67,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
