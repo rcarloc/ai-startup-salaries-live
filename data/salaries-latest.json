@@ -647,11 +647,11 @@
     "department": "Engineering",
     "location": "New York City",
     "isRemote": false,
-    "salaryMin": 300000.0,
+    "salaryMin": 250000.0,
     "salaryMax": 500000.0,
     "currency": "USD",
     "offersEquity": true,
-    "compensationSummary": "$300K – $500K • Offers Equity",
+    "compensationSummary": "$250K – $500K • Offers Equity",
     "publishedAt": "2026-12-01T20:32:53.975+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/mercor/cbff2229-0bf0-4ca4-a794-fb3ff358e8e6"
   },
@@ -10896,6 +10896,54 @@
     "jobUrl": "https://jobs.ashbyhq.com/harvey/8e420b36-6711-49dd-8a64-f246270af7d3"
   },
   {
+    "jobKey": "harvey:4af26a6e-28cc-4b58-9f01-5524f0c0cdb3",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Sales Manager, Mid Market",
+    "department": "Go to Market",
+    "location": "New York",
+    "isRemote": true,
+    "salaryMin": 320000.0,
+    "salaryMax": 340000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$320K – $340K • Offers Equity • OTE 50/50",
+    "publishedAt": "2026-12-30T17:31:23.544+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/4af26a6e-28cc-4b58-9f01-5524f0c0cdb3"
+  },
+  {
+    "jobKey": "harvey:bbad6b8c-496f-4693-aaa2-2a1e032a8bea",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Sales Manager, Mid Market",
+    "department": "Go to Market",
+    "location": "San Francisco",
+    "isRemote": true,
+    "salaryMin": 320000.0,
+    "salaryMax": 340000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$320K – $340K • Offers Equity • OTE 50/50",
+    "publishedAt": "2026-12-30T17:31:28.883+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/bbad6b8c-496f-4693-aaa2-2a1e032a8bea"
+  },
+  {
+    "jobKey": "harvey:3f9fabee-a035-4a97-87d8-11eca1bce2f7",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Sales Manager, Mid Market",
+    "department": "Go to Market",
+    "location": "Chicago",
+    "isRemote": true,
+    "salaryMin": 320000.0,
+    "salaryMax": 340000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$320K – $340K • Offers Equity • OTE 50/50",
+    "publishedAt": "2026-12-30T17:31:26.460+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/3f9fabee-a035-4a97-87d8-11eca1bce2f7"
+  },
+  {
     "jobKey": "harvey:19db4c0a-8883-43c3-b667-60463098feb2",
     "company": "Harvey",
     "companySlug": "harvey",
@@ -13968,6 +14016,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/harvey/7103fd26-a5c9-4619-9ecf-e1fca89c0d6b"
   },
   {
+    "jobKey": "harvey:42937ad1-06d5-46ec-999a-cb7b1fe7752a",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Legal Engineer, Product Specialist - Remote (Bentonville, AR)",
+    "department": "Go to Market",
+    "location": "Remote",
+    "isRemote": true,
+    "salaryMin": 275000.0,
+    "salaryMax": 320000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$275K – $320K • Offers Equity • OTE 75/25",
+    "publishedAt": "2026-12-30T16:50:12.446+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a"
+  },
+  {
     "jobKey": "harvey:6be9a875-eb12-4d02-939d-1221f01a711f",
     "company": "Harvey",
     "companySlug": "harvey",
@@ -16896,22 +16960,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ramp/971abc99-f20b-43f0-91d6-90bcbfa2c8d9"
   },
   {
-    "jobKey": "ramp:be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
-    "company": "Ramp",
-    "companySlug": "ramp",
-    "title": "Solutions Consultant, Post Sales | Strategic",
-    "department": "Sales",
-    "location": "Remote (US)",
-    "isRemote": true,
-    "salaryMin": 0.0,
-    "salaryMax": 298000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$0 – $298K • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-11-19T19:09:55.904+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10"
-  },
-  {
     "jobKey": "ramp:4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
     "company": "Ramp",
     "companySlug": "ramp",
@@ -18510,22 +18558,6 @@
     "compensationSummary": "$240K – $280K • Offers Equity",
     "publishedAt": "2026-11-05T22:36:52.487+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Abridge/89db9a1b-a590-4f17-be65-ac21507945c0"
-  },
-  {
-    "jobKey": "ashby:92f723a8-6fb1-4314-a311-8fcf25ea286b",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Mid Market Account Executive - Americas (West)",
-    "department": "Sales",
-    "location": "Remote - US",
-    "isRemote": true,
-    "salaryMin": 180000.0,
-    "salaryMax": 280000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$180K – $280K • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-08-12T00:58:25.441+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/92f723a8-6fb1-4314-a311-8fcf25ea286b"
   },
   {
     "jobKey": "baseten:cf7cd452-6946-4f61-aaf0-8e7b85cf6e03",
@@ -22144,6 +22176,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/Abridge/1fe05984-e1cf-41d7-bd4f-571064daf361"
   },
   {
+    "jobKey": "ashby:4a855fbc-aac7-46ff-bffd-0668abf6c339",
+    "company": "Ashby",
+    "companySlug": "ashby",
+    "title": "Commercial Counsel",
+    "department": "Legal",
+    "location": "Remote - US",
+    "isRemote": true,
+    "salaryMin": 200000.0,
+    "salaryMax": 250000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$200K – $250K • Offers Equity • Multiple Ranges",
+    "publishedAt": "2026-11-05T16:08:16.123+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/4a855fbc-aac7-46ff-bffd-0668abf6c339"
+  },
+  {
     "jobKey": "ashby:fd86edd7-3af0-4977-a61a-215212c296fa",
     "company": "Ashby",
     "companySlug": "ashby",
@@ -23582,22 +23630,6 @@
     "compensationSummary": "$158.4K – $242K • Offers Equity • Offers Commission • 70/30 split",
     "publishedAt": "2026-09-17T12:33:01.170+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca"
-  },
-  {
-    "jobKey": "ashby:206c6a86-74e3-4fcf-9175-fdfe07858676",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Manager of Renewals, SMB",
-    "department": "Customer Success",
-    "location": "Remote - US",
-    "isRemote": true,
-    "salaryMin": 180000.0,
-    "salaryMax": 241500.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$180K – $241.5K • Offers Equity • Offers Commission • Multiple Ranges",
-    "publishedAt": "2026-11-10T23:30:21.130+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/206c6a86-74e3-4fcf-9175-fdfe07858676"
   },
   {
     "jobKey": "ashby:7a3ff629-6c67-4aa5-bea4-f1d88b3b4777",
@@ -25120,22 +25152,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ramp/20e8c294-5cbb-45b4-ad1d-61adb804c516"
   },
   {
-    "jobKey": "ashby:2a405d8b-11e8-4337-878a-d11e8ef002c7",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Director of Recruiting Operations Consulting",
-    "department": "Customer Success",
-    "location": "Remote - US",
-    "isRemote": true,
-    "salaryMin": 175000.0,
-    "salaryMax": 235750.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$175,000 – $235,750 • Offers Equity • Offers Bonus • Multiple Ranges",
-    "publishedAt": "2026-12-18T19:24:43.537+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/2a405d8b-11e8-4337-878a-d11e8ef002c7"
-  },
-  {
     "jobKey": "ashby:1c086324-64fa-4714-83d3-b6a0bfded6f4",
     "company": "Ashby",
     "companySlug": "ashby",
@@ -25148,7 +25164,7 @@
     "currency": "USD",
     "offersEquity": true,
     "compensationSummary": "$145,000 – $235,750 • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-12-29T19:08:13.769+00:00",
+    "publishedAt": "2026-12-30T22:27:50.100+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Ashby/1c086324-64fa-4714-83d3-b6a0bfded6f4"
   },
   {
@@ -26816,22 +26832,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/WRITER/92aff9c5-d635-4183-a1f3-709e785e8156"
   },
   {
-    "jobKey": "ashby:ae9df091-112c-4a59-b3d1-49d6e0ed3de9",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Integrations Consultant - Americas",
-    "department": "Customer Success",
-    "location": "Remote - US",
-    "isRemote": true,
-    "salaryMin": 165000.0,
-    "salaryMax": 224000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$165K – $224K • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-10-01T17:52:31.311+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/ae9df091-112c-4a59-b3d1-49d6e0ed3de9"
-  },
-  {
     "jobKey": "vanta:383e20b0-b2c5-4c4f-9406-46f0a671a7bc",
     "company": "Vanta",
     "companySlug": "vanta",
@@ -27790,22 +27790,6 @@
     "compensationSummary": "$115K – $215K • $115K – $215K Commission",
     "publishedAt": "2026-12-19T04:13:29.560+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb"
-  },
-  {
-    "jobKey": "perplexity:2be717cb-ad3e-4052-a464-79b107a70406",
-    "company": "Perplexity",
-    "companySlug": "perplexity",
-    "title": "Demand Generation Lead",
-    "department": "Marketing & Communications",
-    "location": "San Francisco",
-    "isRemote": true,
-    "salaryMin": 200000.0,
-    "salaryMax": 215000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$200K – $215K • Offers Equity",
-    "publishedAt": "2026-03-17T20:09:18.194+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Perplexity/2be717cb-ad3e-4052-a464-79b107a70406"
   },
   {
     "jobKey": "ramp:440606b5-1923-4f9d-a0ed-c126445b9477",
@@ -29248,22 +29232,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/Sierra/c0c29aa8-0c94-4d03-858e-201d19ee6937"
   },
   {
-    "jobKey": "ashby:d16b386a-bc30-412e-8859-1c35f7c19235",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Manager of Mid-Market Customer Success - Americas",
-    "department": "Customer Success",
-    "location": "Remote - US",
-    "isRemote": true,
-    "salaryMin": 150000.0,
-    "salaryMax": 198000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$150K – $198K • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-12-16T20:35:00.080+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/d16b386a-bc30-412e-8859-1c35f7c19235"
-  },
-  {
     "jobKey": "writer:bb04804e-6332-4a89-8651-b962ca529fd7",
     "company": "Writer",
     "companySlug": "writer",
@@ -30560,6 +30528,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/harvey/cc8f74a2-19aa-4a30-b117-122c8404bc60"
   },
   {
+    "jobKey": "harvey:72f9e711-f9e8-4fe4-8467-687a944386ac",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "SMB Account Executive",
+    "department": "Go to Market",
+    "location": "Boston",
+    "isRemote": true,
+    "salaryMin": 180000.0,
+    "salaryMax": 180000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$180K • Offers Equity",
+    "publishedAt": "2026-12-30T17:28:58.623+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/72f9e711-f9e8-4fe4-8467-687a944386ac"
+  },
+  {
     "jobKey": "harvey:fcfdeffe-5890-49b0-a98f-8689a930c151",
     "company": "Harvey",
     "companySlug": "harvey",
@@ -31310,6 +31294,22 @@
     "compensationSummary": "$120K – $170K",
     "publishedAt": "2026-11-30T18:05:20.053+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/parallel/95b7ee04-39ca-491a-868e-29cce3cc2580"
+  },
+  {
+    "jobKey": "parallel:b976ec6e-edc0-4b26-94bf-cd621a552df6",
+    "company": "Parallel",
+    "companySlug": "parallel",
+    "title": "Help Desk Admin",
+    "department": "Operations",
+    "location": "San Francisco or Palo Alto",
+    "isRemote": false,
+    "salaryMin": 120000.0,
+    "salaryMax": 170000.0,
+    "currency": "USD",
+    "offersEquity": false,
+    "compensationSummary": "$120K – $170K",
+    "publishedAt": "2026-12-30T18:10:08.181+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6"
   },
   {
     "jobKey": "perplexity:9740bc68-7297-4d69-ae54-3be81ae3745a",
@@ -32384,6 +32384,38 @@
     "jobUrl": "https://jobs.ashbyhq.com/linear/d062065e-05bb-42ce-a430-ec205695cc2e"
   },
   {
+    "jobKey": "parallel:c103a08b-e103-41b1-bafa-cc6e386ebd1c",
+    "company": "Parallel",
+    "companySlug": "parallel",
+    "title": "Workplace Coordinator",
+    "department": "Operations",
+    "location": "New York, New York",
+    "isRemote": false,
+    "salaryMin": 100000.0,
+    "salaryMax": 135000.0,
+    "currency": "USD",
+    "offersEquity": false,
+    "compensationSummary": "$100K – $135K",
+    "publishedAt": "2026-12-30T18:21:40.405+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/parallel/c103a08b-e103-41b1-bafa-cc6e386ebd1c"
+  },
+  {
+    "jobKey": "parallel:3a5e3d59-9fed-429c-b13e-547ac07529aa",
+    "company": "Parallel",
+    "companySlug": "parallel",
+    "title": "Workplace Coordinator",
+    "department": "Operations",
+    "location": "Palo Alto, California",
+    "isRemote": false,
+    "salaryMin": 100000.0,
+    "salaryMax": 135000.0,
+    "currency": "USD",
+    "offersEquity": false,
+    "compensationSummary": "$100K – $135K",
+    "publishedAt": "2026-12-30T18:21:43.214+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/parallel/3a5e3d59-9fed-429c-b13e-547ac07529aa"
+  },
+  {
     "jobKey": "ramp:7ddb6d79-41e5-42f7-8e07-c4efe69d4be0",
     "company": "Ramp",
     "companySlug": "ramp",
@@ -32944,22 +32976,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/decagon/e86490e3-3045-4224-8db3-f288899cad83"
   },
   {
-    "jobKey": "exa:d613dccd-6ed4-450d-a66a-a4c69342d6f6",
-    "company": "Exa",
-    "companySlug": "exa",
-    "title": "Field Marketing Coordinator",
-    "department": "Marketing",
-    "location": "San Francisco, California",
-    "isRemote": false,
-    "salaryMin": 80000.0,
-    "salaryMax": 110000.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$80K – $110K • Offers Equity",
-    "publishedAt": "2026-12-10T07:46:38.323+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/exa/d613dccd-6ed4-450d-a66a-a4c69342d6f6"
-  },
-  {
     "jobKey": "harvey:08d3d70d-80a6-429d-8a27-d5efd41372f5",
     "company": "Harvey",
     "companySlug": "harvey",
@@ -33070,22 +33086,6 @@
     "compensationSummary": "$66.5K – $105K • Offers Equity • Offers Commission • Multiple Ranges",
     "publishedAt": "2026-09-03T23:12:25.420+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ramp/83eec8f4-c37d-43c9-860b-27223eee3643"
-  },
-  {
-    "jobKey": "ashby:b64e1498-04ae-4747-8930-a42d4ce6c047",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Product Support Specialist - Americas",
-    "department": "Customer Success",
-    "location": "Remote - US",
-    "isRemote": true,
-    "salaryMin": 70000.0,
-    "salaryMax": 104250.0,
-    "currency": "USD",
-    "offersEquity": true,
-    "compensationSummary": "$70,000 – $104,250 • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-02-20T13:14:50.065+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/b64e1498-04ae-4747-8930-a42d4ce6c047"
   },
   {
     "jobKey": "fireworks:f7267c47-a6b0-48dd-9d79-a848228f9acc",
@@ -33598,22 +33598,6 @@
     "compensationSummary": "€110K – €195.5K • Offers Equity • Offers Commission • Multiple Ranges",
     "publishedAt": "2026-09-08T16:27:26.694+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Ashby/86a60834-ba64-484d-9658-afa1bc97a957"
-  },
-  {
-    "jobKey": "ashby:f63dcac2-dfcc-482d-9111-e902f274ce75",
-    "company": "Ashby",
-    "companySlug": "ashby",
-    "title": "Mid-Market Customer Success Manager - EMEA (German speaking)",
-    "department": "Customer Success",
-    "location": "Remote - European Union",
-    "isRemote": true,
-    "salaryMin": 45000.0,
-    "salaryMax": 105000.0,
-    "currency": "EUR",
-    "offersEquity": true,
-    "compensationSummary": "€45K – €105K • Offers Equity • Multiple Ranges",
-    "publishedAt": "2026-11-16T18:58:56.592+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/f63dcac2-dfcc-482d-9111-e902f274ce75"
   },
   {
     "jobKey": "ashby:dc344264-ccec-47c1-b4fc-0862633b26ba",
@@ -37840,22 +37824,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf"
   },
   {
-    "jobKey": "cohere:bdcdc6d1-2379-40fe-bfb6-d61768043b37",
-    "company": "Cohere",
-    "companySlug": "cohere",
-    "title": "Senior Account Executive",
-    "department": "Revenue",
-    "location": "United Kingdom",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-02T12:06:39.216+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37"
-  },
-  {
     "jobKey": "cohere:f9316921-8507-45c8-bdb4-c46bf8833154",
     "company": "Cohere",
     "companySlug": "cohere",
@@ -39598,22 +39566,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-11-02T20:40:59.147+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/2a99d0a0-adae-41b5-a7ef-f1d3faee60a7"
-  },
-  {
-    "jobKey": "elevenlabs:f090d901-2305-4e72-b09d-32b7e2e0ca49",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "Strategic Account Executive - Germany",
-    "department": "Revenue",
-    "location": "Germany",
-    "isRemote": false,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-17T15:37:08.170+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/f090d901-2305-4e72-b09d-32b7e2e0ca49"
   },
   {
     "jobKey": "elevenlabs:d2d1efed-213f-45f4-8e18-ba48eaf22020",
@@ -41651,7 +41603,7 @@
     "jobKey": "harvey:5b1cbabb-61c5-45c0-94f9-daa677e36c73",
     "company": "Harvey",
     "companySlug": "harvey",
-    "title": "Account Executive, Mid Market (French Speaking)",
+    "title": "Account Executive, Mid Market (Arabic Speaking)",
     "department": "Go to Market",
     "location": "Dublin",
     "isRemote": true,
@@ -41680,22 +41632,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/harvey/562ff9e0-709d-4830-b2ce-2d40153d2a90"
   },
   {
-    "jobKey": "harvey:669bf81e-3f34-406a-bfe5-07f45dc66839",
-    "company": "Harvey",
-    "companySlug": "harvey",
-    "title": "Account Executive, Mid Market (Italian Speaking)",
-    "department": "Go to Market",
-    "location": "Dublin",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-10-02T16:42:55.761+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/harvey/669bf81e-3f34-406a-bfe5-07f45dc66839"
-  },
-  {
     "jobKey": "harvey:758d43a5-eb76-4ca6-b79c-6607415a7e86",
     "company": "Harvey",
     "companySlug": "harvey",
@@ -41710,6 +41646,38 @@
     "compensationSummary": "",
     "publishedAt": "2026-10-02T16:42:45.840+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/harvey/758d43a5-eb76-4ca6-b79c-6607415a7e86"
+  },
+  {
+    "jobKey": "harvey:669bf81e-3f34-406a-bfe5-07f45dc66839",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Account Executive, Mid Market (Portuguese Speaking)",
+    "department": "Go to Market",
+    "location": "Dublin",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-10-02T16:42:55.761+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/669bf81e-3f34-406a-bfe5-07f45dc66839"
+  },
+  {
+    "jobKey": "harvey:46ca5e0d-20c3-44e6-b30e-09eac08726ab",
+    "company": "Harvey",
+    "companySlug": "harvey",
+    "title": "Account Executive, Mid Market (Spanish Speaking)",
+    "department": "Go to Market",
+    "location": "London",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-30T16:31:11.368+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/harvey/46ca5e0d-20c3-44e6-b30e-09eac08726ab"
   },
   {
     "jobKey": "harvey:9ab52bf5-0d83-418a-bf03-e7dd75359473",
@@ -42798,22 +42766,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-11-06T16:40:57.406+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/harvey/a5d3cbcd-60e4-4420-b332-f936bb4bc46b"
-  },
-  {
-    "jobKey": "harvey:389a98fb-f2d5-4b68-a550-4000bdb502de",
-    "company": "Harvey",
-    "companySlug": "harvey",
-    "title": "Legal Engineer, Product Specialist",
-    "department": "Go to Market",
-    "location": "Singapore",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-11-09T12:11:45.244+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/harvey/389a98fb-f2d5-4b68-a550-4000bdb502de"
   },
   {
     "jobKey": "harvey:fffebcb9-209f-4d8d-8678-4bff6b32b931",
@@ -51328,6 +51280,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/PostHog/8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3"
   },
   {
+    "jobKey": "posthog:c4103ffb-e322-469a-9672-bb4587474bfd",
+    "company": "PostHog",
+    "companySlug": "posthog",
+    "title": "Content Marketer (AEO & SEO)",
+    "department": "Marketing",
+    "location": "Remote",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-30T20:25:15.582+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd"
+  },
+  {
     "jobKey": "posthog:f154781c-0777-4374-8108-5140de5f3871",
     "company": "PostHog",
     "companySlug": "posthog",
@@ -51902,6 +51870,38 @@
     "compensationSummary": "",
     "publishedAt": "2026-09-18T15:02:39.701+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/resend/6589bee8-3ec9-4620-90b6-890b23464c4d"
+  },
+  {
+    "jobKey": "resend:7da26fc5-1958-43f2-97dd-7df9a8256119",
+    "company": "Resend",
+    "companySlug": "resend",
+    "title": "Backend Engineer, Trust and Safety",
+    "department": "Engineering",
+    "location": "Americas",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-30T20:22:01.247+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119"
+  },
+  {
+    "jobKey": "resend:7d39bce5-f081-43e9-b89b-198b91e4f02a",
+    "company": "Resend",
+    "companySlug": "resend",
+    "title": "Backend Engineer, Trust and Safety",
+    "department": "Engineering",
+    "location": "Europe",
+    "isRemote": true,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-30T20:23:07.204+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a"
   },
   {
     "jobKey": "resend:36f64558-3043-40b0-b589-8a6a2d38f85e",

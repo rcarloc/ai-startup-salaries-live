@@ -1,207 +1,243 @@
 {
-  "updatedAt": "2026-12-30T15:42:25Z",
-  "addedCount": 8,
-  "removedCount": 14,
+  "updatedAt": "2026-12-31T15:54:54Z",
+  "addedCount": 13,
+  "removedCount": 13,
   "added": [
     {
-      "jobKey": "mercor:a495c527-42e9-4390-b41b-2aed292adf9c",
-      "company": "Mercor",
-      "title": "Sales Enablement Lead",
-      "salaryMin": 240000.0,
-      "salaryMax": 300000.0,
+      "jobKey": "harvey:4af26a6e-28cc-4b58-9f01-5524f0c0cdb3",
+      "company": "Harvey",
+      "title": "Sales Manager, Mid Market",
+      "salaryMin": 320000.0,
+      "salaryMax": 340000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/mercor/a495c527-42e9-4390-b41b-2aed292adf9c"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/4af26a6e-28cc-4b58-9f01-5524f0c0cdb3"
     },
     {
-      "jobKey": "fireworks:fc3db1f2-3b04-4892-99c7-edb3a1dc1801",
-      "company": "Fireworks AI",
-      "title": "Member of Technical Staff, Infra Bets",
-      "salaryMin": 200000.0,
-      "salaryMax": 290000.0,
+      "jobKey": "harvey:bbad6b8c-496f-4693-aaa2-2a1e032a8bea",
+      "company": "Harvey",
+      "title": "Sales Manager, Mid Market",
+      "salaryMin": 320000.0,
+      "salaryMax": 340000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/bbad6b8c-496f-4693-aaa2-2a1e032a8bea"
     },
     {
-      "jobKey": "ashby:1c086324-64fa-4714-83d3-b6a0bfded6f4",
+      "jobKey": "harvey:3f9fabee-a035-4a97-87d8-11eca1bce2f7",
+      "company": "Harvey",
+      "title": "Sales Manager, Mid Market",
+      "salaryMin": 320000.0,
+      "salaryMax": 340000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/3f9fabee-a035-4a97-87d8-11eca1bce2f7"
+    },
+    {
+      "jobKey": "harvey:42937ad1-06d5-46ec-999a-cb7b1fe7752a",
+      "company": "Harvey",
+      "title": "Legal Engineer, Product Specialist - Remote (Bentonville, AR)",
+      "salaryMin": 275000.0,
+      "salaryMax": 320000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a"
+    },
+    {
+      "jobKey": "ashby:4a855fbc-aac7-46ff-bffd-0668abf6c339",
       "company": "Ashby",
-      "title": "Manager, Strategic Implementations - Americas",
-      "salaryMin": 145000.0,
-      "salaryMax": 235750.0,
+      "title": "Commercial Counsel",
+      "salaryMin": 200000.0,
+      "salaryMax": 250000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Ashby/1c086324-64fa-4714-83d3-b6a0bfded6f4"
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/4a855fbc-aac7-46ff-bffd-0668abf6c339"
     },
     {
-      "jobKey": "openai:f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
-      "company": "OpenAI",
-      "title": "Deal Operations, AMER",
-      "salaryMin": 211000.0,
-      "salaryMax": 234000.0,
+      "jobKey": "harvey:72f9e711-f9e8-4fe4-8467-687a944386ac",
+      "company": "Harvey",
+      "title": "SMB Account Executive",
+      "salaryMin": 180000.0,
+      "salaryMax": 180000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/72f9e711-f9e8-4fe4-8467-687a944386ac"
     },
     {
-      "jobKey": "watershed:7e96d09d-4cf7-4271-81ec-16d0188ffa8f",
-      "company": "Watershed",
-      "title": "Customer success manager, enterprise",
-      "salaryMin": 154800.0,
-      "salaryMax": 172000.0,
+      "jobKey": "parallel:b976ec6e-edc0-4b26-94bf-cd621a552df6",
+      "company": "Parallel",
+      "title": "Help Desk Admin",
+      "salaryMin": 120000.0,
+      "salaryMax": 170000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Watershed/7e96d09d-4cf7-4271-81ec-16d0188ffa8f"
+      "jobUrl": "https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6"
     },
     {
-      "jobKey": "fireworks:d841beed-4bd6-4109-957e-4443b2a4af81",
-      "company": "Fireworks AI",
-      "title": "Member of Technical Staff, Infra Bets, EMEA",
+      "jobKey": "parallel:c103a08b-e103-41b1-bafa-cc6e386ebd1c",
+      "company": "Parallel",
+      "title": "Workplace Coordinator",
+      "salaryMin": 100000.0,
+      "salaryMax": 135000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/parallel/c103a08b-e103-41b1-bafa-cc6e386ebd1c"
+    },
+    {
+      "jobKey": "parallel:3a5e3d59-9fed-429c-b13e-547ac07529aa",
+      "company": "Parallel",
+      "title": "Workplace Coordinator",
+      "salaryMin": 100000.0,
+      "salaryMax": 135000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/parallel/3a5e3d59-9fed-429c-b13e-547ac07529aa"
+    },
+    {
+      "jobKey": "harvey:46ca5e0d-20c3-44e6-b30e-09eac08726ab",
+      "company": "Harvey",
+      "title": "Account Executive, Mid Market (Spanish Speaking)",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/fireworks/d841beed-4bd6-4109-957e-4443b2a4af81"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/46ca5e0d-20c3-44e6-b30e-09eac08726ab"
     },
     {
-      "jobKey": "fireworks:8df82b0e-2a47-468c-a8a6-e9fee3f1592f",
-      "company": "Fireworks AI",
-      "title": "Workplace Technology Associate (Contract)",
+      "jobKey": "posthog:c4103ffb-e322-469a-9672-bb4587474bfd",
+      "company": "PostHog",
+      "title": "Content Marketer (AEO & SEO)",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/fireworks/8df82b0e-2a47-468c-a8a6-e9fee3f1592f"
+      "jobUrl": "https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd"
     },
     {
-      "jobKey": "sierra:8e477331-3525-4e87-b311-e500f0fa61e9",
-      "company": "Sierra",
-      "title": "Enterprise Sales Director, Financial Services",
-      "salaryMin": 385000.0,
-      "salaryMax": 465000.0,
-      "currency": "AUD",
-      "jobUrl": "https://jobs.ashbyhq.com/Sierra/8e477331-3525-4e87-b311-e500f0fa61e9"
+      "jobKey": "resend:7da26fc5-1958-43f2-97dd-7df9a8256119",
+      "company": "Resend",
+      "title": "Backend Engineer, Trust and Safety",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119"
+    },
+    {
+      "jobKey": "resend:7d39bce5-f081-43e9-b89b-198b91e4f02a",
+      "company": "Resend",
+      "title": "Backend Engineer, Trust and Safety",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a"
     }
   ],
   "removed": [
     {
-      "jobKey": "ashby:54714e14-7cbc-4402-b8d4-c0a2dae97299",
+      "jobKey": "ramp:be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+      "company": "Ramp",
+      "title": "Solutions Consultant, Post Sales | Strategic",
+      "salaryMin": 0.0,
+      "salaryMax": 298000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10"
+    },
+    {
+      "jobKey": "ashby:92f723a8-6fb1-4314-a311-8fcf25ea286b",
       "company": "Ashby",
-      "title": "Head of Mid Market Sales, Americas",
-      "salaryMin": 320000.0,
-      "salaryMax": 407500.0,
+      "title": "Mid Market Account Executive - Americas (West)",
+      "salaryMin": 180000.0,
+      "salaryMax": 280000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Ashby/54714e14-7cbc-4402-b8d4-c0a2dae97299"
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/92f723a8-6fb1-4314-a311-8fcf25ea286b"
     },
     {
-      "jobKey": "livekit:d0dbf189-af6d-400e-ac1f-4da798be85bb",
-      "company": "LiveKit",
-      "title": "Staff Product Manager, Telephony",
-      "salaryMin": 225000.0,
-      "salaryMax": 265000.0,
+      "jobKey": "ashby:206c6a86-74e3-4fcf-9175-fdfe07858676",
+      "company": "Ashby",
+      "title": "Manager of Renewals, SMB",
+      "salaryMin": 180000.0,
+      "salaryMax": 241500.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/livekit/d0dbf189-af6d-400e-ac1f-4da798be85bb"
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/206c6a86-74e3-4fcf-9175-fdfe07858676"
     },
     {
-      "jobKey": "baseten:daaaa311-600a-4cb5-a21b-35614a4ba282",
-      "company": "Baseten",
-      "title": "Revenue Strategy & Operations Manager (Solutions Architects)",
-      "salaryMin": 185000.0,
-      "salaryMax": 235000.0,
+      "jobKey": "ashby:2a405d8b-11e8-4337-878a-d11e8ef002c7",
+      "company": "Ashby",
+      "title": "Director of Recruiting Operations Consulting",
+      "salaryMin": 175000.0,
+      "salaryMax": 235750.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/baseten/daaaa311-600a-4cb5-a21b-35614a4ba282"
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/2a405d8b-11e8-4337-878a-d11e8ef002c7"
     },
     {
-      "jobKey": "parallel:07e9f010-e7c8-4c01-b650-997b659c53fb",
-      "company": "Parallel",
-      "title": "Legal Engineer",
-      "salaryMin": 135000.0,
-      "salaryMax": 200000.0,
+      "jobKey": "ashby:ae9df091-112c-4a59-b3d1-49d6e0ed3de9",
+      "company": "Ashby",
+      "title": "Integrations Consultant - Americas",
+      "salaryMin": 165000.0,
+      "salaryMax": 224000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/parallel/07e9f010-e7c8-4c01-b650-997b659c53fb"
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/ae9df091-112c-4a59-b3d1-49d6e0ed3de9"
     },
     {
-      "jobKey": "ramp:7e531974-caac-46a2-804e-c6c3140bfda4",
-      "company": "Ramp",
-      "title": "Associate, Deal Operations",
-      "salaryMin": 140000.0,
-      "salaryMax": 192000.0,
+      "jobKey": "perplexity:2be717cb-ad3e-4052-a464-79b107a70406",
+      "company": "Perplexity",
+      "title": "Demand Generation Lead",
+      "salaryMin": 200000.0,
+      "salaryMax": 215000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/ramp/7e531974-caac-46a2-804e-c6c3140bfda4"
+      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/2be717cb-ad3e-4052-a464-79b107a70406"
     },
     {
-      "jobKey": "baseten:2c7a4042-6c6b-4059-bfdb-7fa987326edb",
-      "company": "Baseten",
-      "title": "Field Marketing Manager",
+      "jobKey": "ashby:d16b386a-bc30-412e-8859-1c35f7c19235",
+      "company": "Ashby",
+      "title": "Manager of Mid-Market Customer Success - Americas",
       "salaryMin": 150000.0,
-      "salaryMax": 175000.0,
+      "salaryMax": 198000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/baseten/2c7a4042-6c6b-4059-bfdb-7fa987326edb"
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/d16b386a-bc30-412e-8859-1c35f7c19235"
     },
     {
-      "jobKey": "ramp:31bd9e9e-102f-4051-abc1-22cdd7d9617a",
-      "company": "Ramp",
-      "title": "Legal & Privacy Operations Associate",
-      "salaryMin": 110000.0,
-      "salaryMax": 155000.0,
+      "jobKey": "exa:d613dccd-6ed4-450d-a66a-a4c69342d6f6",
+      "company": "Exa",
+      "title": "Field Marketing Coordinator",
+      "salaryMin": 80000.0,
+      "salaryMax": 110000.0,
       "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/ramp/31bd9e9e-102f-4051-abc1-22cdd7d9617a"
+      "jobUrl": "https://jobs.ashbyhq.com/exa/d613dccd-6ed4-450d-a66a-a4c69342d6f6"
     },
     {
-      "jobKey": "cohere:bb10d507-b8ca-4c48-a137-333b710b6908",
+      "jobKey": "ashby:b64e1498-04ae-4747-8930-a42d4ce6c047",
+      "company": "Ashby",
+      "title": "Product Support Specialist - Americas",
+      "salaryMin": 70000.0,
+      "salaryMax": 104250.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/b64e1498-04ae-4747-8930-a42d4ce6c047"
+    },
+    {
+      "jobKey": "ashby:f63dcac2-dfcc-482d-9111-e902f274ce75",
+      "company": "Ashby",
+      "title": "Mid-Market Customer Success Manager - EMEA (German speaking)",
+      "salaryMin": 45000.0,
+      "salaryMax": 105000.0,
+      "currency": "EUR",
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/f63dcac2-dfcc-482d-9111-e902f274ce75"
+    },
+    {
+      "jobKey": "cohere:bdcdc6d1-2379-40fe-bfb6-d61768043b37",
       "company": "Cohere",
-      "title": "Finance Systems Senior Analyst",
-      "salaryMin": 85000.0,
-      "salaryMax": 140000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/cohere/bb10d507-b8ca-4c48-a137-333b710b6908"
-    },
-    {
-      "jobKey": "fireworks:14a2388e-3d7d-4f62-b5a4-44d5172a1520",
-      "company": "Fireworks AI",
-      "title": "IT Support Engineer",
+      "title": "Senior Account Executive",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/fireworks/14a2388e-3d7d-4f62-b5a4-44d5172a1520"
+      "jobUrl": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37"
     },
     {
-      "jobKey": "harvey:d417b205-a4f2-40f7-bbb4-9e032ea912fd",
+      "jobKey": "elevenlabs:f090d901-2305-4e72-b09d-32b7e2e0ca49",
+      "company": "ElevenLabs",
+      "title": "Strategic Account Executive - Germany",
+      "salaryMin": null,
+      "salaryMax": null,
+      "currency": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/f090d901-2305-4e72-b09d-32b7e2e0ca49"
+    },
+    {
+      "jobKey": "harvey:389a98fb-f2d5-4b68-a550-4000bdb502de",
       "company": "Harvey",
-      "title": "Enterprise Customer Success Manager",
+      "title": "Legal Engineer, Product Specialist",
       "salaryMin": null,
       "salaryMax": null,
       "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/d417b205-a4f2-40f7-bbb4-9e032ea912fd"
-    },
-    {
-      "jobKey": "harvey:460bcd61-c6a2-4b50-8e2c-4085046790f0",
-      "company": "Harvey",
-      "title": "Head of Mid-Market Sales, EMEA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/460bcd61-c6a2-4b50-8e2c-4085046790f0"
-    },
-    {
-      "jobKey": "harvey:bc479bb5-445f-4e9f-a0bc-d2e1bab03947",
-      "company": "Harvey",
-      "title": "Manager, GTM Platform Engineering",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/bc479bb5-445f-4e9f-a0bc-d2e1bab03947"
-    },
-    {
-      "jobKey": "harvey:5c9f4afc-2758-4852-88dd-698485c23618",
-      "company": "Harvey",
-      "title": "Manager, GTM Platform Engineering",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/5c9f4afc-2758-4852-88dd-698485c23618"
-    },
-    {
-      "jobKey": "harvey:637d5f7d-759d-40f3-868d-f3a45d37ff10",
-      "company": "Harvey",
-      "title": "Sales Manager, Enterprise",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/harvey/637d5f7d-759d-40f3-868d-f3a45d37ff10"
+      "jobUrl": "https://jobs.ashbyhq.com/harvey/389a98fb-f2d5-4b68-a550-4000bdb502de"
     }
   ]
 }

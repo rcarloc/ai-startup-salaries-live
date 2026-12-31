@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T15:42:25Z",
+  "updatedAt": "2026-12-31T15:54:54Z",
   "companiesCount": 34,
   "totalJobs": 3487,
-  "salariedJobs": 2323,
-  "addedToday": 8,
-  "removedToday": 14,
+  "salariedJobs": 2322,
+  "addedToday": 13,
+  "removedToday": 13,
   "companies": [
     {
       "company": "OpenAI",
@@ -19,18 +19,18 @@
       "company": "Harvey",
       "slug": "harvey",
       "boardUrl": "https://jobs.ashbyhq.com/harvey",
-      "activeJobs": 319,
-      "salariedJobs": 219,
-      "medianUsd": 240000,
+      "activeJobs": 324,
+      "salariedJobs": 224,
+      "medianUsd": 241700,
       "maxUsd": 500000
     },
     {
       "company": "Ramp",
       "slug": "ramp",
       "boardUrl": "https://jobs.ashbyhq.com/ramp",
-      "activeJobs": 176,
-      "salariedJobs": 168,
-      "medianUsd": 211250,
+      "activeJobs": 175,
+      "salariedJobs": 167,
+      "medianUsd": 210000,
       "maxUsd": 620000
     },
     {
@@ -46,9 +46,9 @@
       "company": "Perplexity",
       "slug": "perplexity",
       "boardUrl": "https://jobs.ashbyhq.com/perplexity",
-      "activeJobs": 153,
-      "salariedJobs": 130,
-      "medianUsd": 257500,
+      "activeJobs": 152,
+      "salariedJobs": 129,
+      "medianUsd": 260000,
       "maxUsd": 550000
     },
     {
@@ -73,7 +73,7 @@
       "company": "Cohere",
       "slug": "cohere",
       "boardUrl": "https://jobs.ashbyhq.com/cohere",
-      "activeJobs": 140,
+      "activeJobs": 139,
       "salariedJobs": 95,
       "medianUsd": 198500,
       "maxUsd": 675000
@@ -118,8 +118,8 @@
       "company": "Exa",
       "slug": "exa",
       "boardUrl": "https://jobs.ashbyhq.com/exa",
-      "activeJobs": 68,
-      "salariedJobs": 64,
+      "activeJobs": 67,
+      "salariedJobs": 63,
       "medianUsd": 230000,
       "maxUsd": 450000
     },
@@ -127,8 +127,8 @@
       "company": "Ashby",
       "slug": "ashby",
       "boardUrl": "https://jobs.ashbyhq.com/ashby",
-      "activeJobs": 58,
-      "salariedJobs": 58,
+      "activeJobs": 52,
+      "salariedJobs": 52,
       "medianUsd": 214000,
       "maxUsd": 407500
     },
@@ -136,8 +136,8 @@
       "company": "Parallel",
       "slug": "parallel",
       "boardUrl": "https://jobs.ashbyhq.com/parallel",
-      "activeJobs": 40,
-      "salariedJobs": 39,
+      "activeJobs": 43,
+      "salariedJobs": 42,
       "medianUsd": 225000,
       "maxUsd": 450000
     },
@@ -271,7 +271,7 @@
       "company": "ElevenLabs",
       "slug": "elevenlabs",
       "boardUrl": "https://jobs.ashbyhq.com/elevenlabs",
-      "activeJobs": 67,
+      "activeJobs": 66,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
@@ -280,7 +280,7 @@
       "company": "Resend",
       "slug": "resend",
       "boardUrl": "https://jobs.ashbyhq.com/resend",
-      "activeJobs": 15,
+      "activeJobs": 17,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
@@ -289,7 +289,7 @@
       "company": "PostHog",
       "slug": "posthog",
       "boardUrl": "https://jobs.ashbyhq.com/posthog",
-      "activeJobs": 6,
+      "activeJobs": 7,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null
