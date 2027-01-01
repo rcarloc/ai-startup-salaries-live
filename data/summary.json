@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T15:54:54Z",
+  "updatedAt": "2027-01-01T16:16:33Z",
   "companiesCount": 34,
-  "totalJobs": 3487,
-  "salariedJobs": 2322,
-  "addedToday": 13,
-  "removedToday": 13,
+  "totalJobs": 3488,
+  "salariedJobs": 2325,
+  "addedToday": 4,
+  "removedToday": 3,
   "companies": [
     {
       "company": "OpenAI",
@@ -46,8 +46,8 @@
       "company": "Perplexity",
       "slug": "perplexity",
       "boardUrl": "https://jobs.ashbyhq.com/perplexity",
-      "activeJobs": 152,
-      "salariedJobs": 129,
+      "activeJobs": 155,
+      "salariedJobs": 132,
       "medianUsd": 260000,
       "maxUsd": 550000
     },
@@ -226,7 +226,7 @@
       "company": "Cognition",
       "slug": "cognition",
       "boardUrl": "https://jobs.ashbyhq.com/cognition",
-      "activeJobs": 188,
+      "activeJobs": 189,
       "salariedJobs": 7,
       "medianUsd": 200000,
       "maxUsd": 280000
@@ -271,7 +271,7 @@
       "company": "ElevenLabs",
       "slug": "elevenlabs",
       "boardUrl": "https://jobs.ashbyhq.com/elevenlabs",
-      "activeJobs": 66,
+      "activeJobs": 63,
       "salariedJobs": 0,
       "medianUsd": null,
       "maxUsd": null

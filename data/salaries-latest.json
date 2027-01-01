@@ -2688,6 +2688,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/Perplexity/d11aa34e-9b71-4246-a528-bc8ee1d87f66"
   },
   {
+    "jobKey": "perplexity:72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539",
+    "company": "Perplexity",
+    "companySlug": "perplexity",
+    "title": "Regional Sales Director, Enterprise Expansion",
+    "department": "Sales",
+    "location": "New York City",
+    "isRemote": true,
+    "salaryMin": 400000.0,
+    "salaryMax": 450000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$400K – $450K • Offers Equity",
+    "publishedAt": "2026-12-31T18:19:10.269+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/Perplexity/72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539"
+  },
+  {
     "jobKey": "perplexity:179dfb70-1190-4e92-9f9a-a63218d36ca4",
     "company": "Perplexity",
     "companySlug": "perplexity",
@@ -9077,7 +9093,7 @@
     "companySlug": "perplexity",
     "title": "Enterprise Account Executive",
     "department": "Sales",
-    "location": "San Francisco",
+    "location": "Austin",
     "isRemote": true,
     "salaryMin": 300000.0,
     "salaryMax": 370000.0,
@@ -9102,6 +9118,22 @@
     "compensationSummary": "$200K – $370K • Offers Equity • Offers Commission",
     "publishedAt": "2026-11-17T00:58:23.654+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/Perplexity/e148b984-eafe-48fa-a679-78a55d371f37"
+  },
+  {
+    "jobKey": "perplexity:2d9bdfe6-7dba-4888-a3ce-21b00b5b82de",
+    "company": "Perplexity",
+    "companySlug": "perplexity",
+    "title": "Enterprise Account Manager",
+    "department": "Sales",
+    "location": "New York City",
+    "isRemote": true,
+    "salaryMin": 200000.0,
+    "salaryMax": 370000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$200K – $370K • Offers Equity • Offers Commission",
+    "publishedAt": "2026-12-31T18:18:00.793+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/Perplexity/2d9bdfe6-7dba-4888-a3ce-21b00b5b82de"
   },
   {
     "jobKey": "openai:c58aecd7-b306-4c06-9648-8090d0a93217",
@@ -26096,6 +26128,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/Perplexity/69a251e2-25be-48d1-b38a-f7282ca034aa"
   },
   {
+    "jobKey": "perplexity:02f2a323-29f1-4b87-a27f-50f809e61f89",
+    "company": "Perplexity",
+    "companySlug": "perplexity",
+    "title": "Commercial Account Manager",
+    "department": "Sales",
+    "location": "New York City",
+    "isRemote": true,
+    "salaryMin": 180000.0,
+    "salaryMax": 230000.0,
+    "currency": "USD",
+    "offersEquity": true,
+    "compensationSummary": "$180K – $230K • Offers Equity",
+    "publishedAt": "2026-12-31T18:16:27.265+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/Perplexity/02f2a323-29f1-4b87-a27f-50f809e61f89"
+  },
+  {
     "jobKey": "perplexity:94e1b3a4-c773-4ee8-982a-ac9be04fbca8",
     "company": "Perplexity",
     "companySlug": "perplexity",
@@ -34544,6 +34592,22 @@
     "jobUrl": "https://jobs.ashbyhq.com/cognition/6b0ae713-b81b-45f6-bb36-4074616e32be"
   },
   {
+    "jobKey": "cognition:a58fb086-7f85-475f-849e-821bf82358db",
+    "company": "Cognition",
+    "companySlug": "cognition",
+    "title": "Demand Gen - General",
+    "department": "Marketing",
+    "location": "San Francisco",
+    "isRemote": false,
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": null,
+    "offersEquity": false,
+    "compensationSummary": "",
+    "publishedAt": "2026-12-31T20:23:21.744+00:00",
+    "jobUrl": "https://jobs.ashbyhq.com/cognition/a58fb086-7f85-475f-849e-821bf82358db"
+  },
+  {
     "jobKey": "cognition:b24559d8-c742-4da9-aa6c-581a00e56090",
     "company": "Cognition",
     "companySlug": "cognition",
@@ -38688,22 +38752,6 @@
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/062dba92-e25b-47ee-b119-aeca540f515f"
   },
   {
-    "jobKey": "elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "Account Executive - Enterprise - Financial Services",
-    "department": "Revenue",
-    "location": "Remote",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-11-30T19:52:44.490+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/98f8ca46-95d1-40ad-8b41-f6d9c6860840"
-  },
-  {
     "jobKey": "elevenlabs:c90159fa-8577-4213-b5b3-356051742c67",
     "company": "ElevenLabs",
     "companySlug": "elevenlabs",
@@ -39134,38 +39182,6 @@
     "compensationSummary": "",
     "publishedAt": "2026-10-07T19:11:45.370+00:00",
     "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f"
-  },
-  {
-    "jobKey": "elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-    "department": "Engineering & Product",
-    "location": "Remote",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-18T14:30:58.551+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90"
-  },
-  {
-    "jobKey": "elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
-    "company": "ElevenLabs",
-    "companySlug": "elevenlabs",
-    "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-    "department": "Engineering & Product",
-    "location": "Remote",
-    "isRemote": true,
-    "salaryMin": null,
-    "salaryMax": null,
-    "currency": null,
-    "offersEquity": false,
-    "compensationSummary": "",
-    "publishedAt": "2026-12-18T14:30:21.279+00:00",
-    "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0"
   },
   {
     "jobKey": "elevenlabs:777342d9-9256-4227-8aaa-8bd8e4b6a08b",
