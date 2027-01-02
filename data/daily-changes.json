@@ -1,72 +1,17 @@
 {
-  "updatedAt": "2027-01-01T16:16:33Z",
-  "addedCount": 4,
-  "removedCount": 3,
-  "added": [
-    {
-      "jobKey": "perplexity:72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539",
-      "company": "Perplexity",
-      "title": "Regional Sales Director, Enterprise Expansion",
-      "salaryMin": 400000.0,
-      "salaryMax": 450000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539"
-    },
-    {
-      "jobKey": "perplexity:2d9bdfe6-7dba-4888-a3ce-21b00b5b82de",
-      "company": "Perplexity",
-      "title": "Enterprise Account Manager",
-      "salaryMin": 200000.0,
-      "salaryMax": 370000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/2d9bdfe6-7dba-4888-a3ce-21b00b5b82de"
-    },
-    {
-      "jobKey": "perplexity:02f2a323-29f1-4b87-a27f-50f809e61f89",
-      "company": "Perplexity",
-      "title": "Commercial Account Manager",
-      "salaryMin": 180000.0,
-      "salaryMax": 230000.0,
-      "currency": "USD",
-      "jobUrl": "https://jobs.ashbyhq.com/Perplexity/02f2a323-29f1-4b87-a27f-50f809e61f89"
-    },
-    {
-      "jobKey": "cognition:a58fb086-7f85-475f-849e-821bf82358db",
-      "company": "Cognition",
-      "title": "Demand Gen - General",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/cognition/a58fb086-7f85-475f-849e-821bf82358db"
-    }
-  ],
+  "updatedAt": "2027-01-02T14:58:57Z",
+  "addedCount": 0,
+  "removedCount": 1,
+  "added": [],
   "removed": [
     {
-      "jobKey": "elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840",
-      "company": "ElevenLabs",
-      "title": "Account Executive - Enterprise - Financial Services",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/98f8ca46-95d1-40ad-8b41-f6d9c6860840"
-    },
-    {
-      "jobKey": "elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90",
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90"
-    },
-    {
-      "jobKey": "elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
-      "company": "ElevenLabs",
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "salaryMin": null,
-      "salaryMax": null,
-      "currency": null,
-      "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0"
+      "jobKey": "exa:489f5539-4e1c-44e7-bc73-624003f85757",
+      "company": "Exa",
+      "title": "Product Manager, Data",
+      "salaryMin": 160000.0,
+      "salaryMax": 270000.0,
+      "currency": "USD",
+      "jobUrl": "https://jobs.ashbyhq.com/exa/489f5539-4e1c-44e7-bc73-624003f85757"
     }
   ]
 }

@@ -1,11 +1,11 @@
-# AI Startup Salaries Live (2027-01-01)
+# AI Startup Salaries Live (2027-01-02)
 
-Daily auto-updating open dataset of **3,488 live jobs** and **2,325 published salaries** across **34 top AI and tech startups** (OpenAI, Harvey, Ramp, Sierra, Perplexity, Baseten, Cohere, Fireworks AI, LangChain, and more) fetched from official public AshbyHQ JSON APIs (`includeCompensation=true`).
+Daily auto-updating open dataset of **3,487 live jobs** and **2,324 published salaries** across **34 top AI and tech startups** (OpenAI, Harvey, Ramp, Sierra, Perplexity, Baseten, Cohere, Fireworks AI, LangChain, and more) fetched from official public AshbyHQ JSON APIs (`includeCompensation=true`).
 
 - **Live Searchable Page:** https://rcarloc.github.io/ai-startup-salaries-live/
 - **Download CSV:** https://raw.githubusercontent.com/rcarloc/ai-startup-salaries-live/main/data/salaries-latest.csv
 - **Download JSON:** https://raw.githubusercontent.com/rcarloc/ai-startup-salaries-live/main/data/salaries-latest.json
-- **Daily Changes:** `+4` new / `-3` closed ([`data/daily-changes.json`](data/daily-changes.json))
+- **Daily Changes:** `+0` new / `-1` closed ([`data/daily-changes.json`](data/daily-changes.json))
 - **Automate Custom Watchlists / Slack Alerts:** [`accommodating_fuel/ashby-jobs-delta-scraper`](https://apify.com/accommodating_fuel/ashby-jobs-delta-scraper) (`$0.40/1K` jobs, `$0` add-ons) · [`ats-jobs-delta-scraper`](https://apify.com/accommodating_fuel/ats-jobs-delta-scraper) (6 ATS platforms)
 
 ## Top 20 Highest-Paying Live Roles
